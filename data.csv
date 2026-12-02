@@ -1,0 +1,1013 @@
+Applicant_ID,Age,Gender,Married,Dependents,Education,Employment_Type,Annual_Income,Credit_Score,Loan_Amount,Employment_Years,Existing_Debt,Property_Area,Loan_Status
+APP10001,24,Male,Yes,2.0,Graduate,UNEMPLOYED,57485.0,676.0,200285.0,16,6911.0,Semiurban,Y
+APP10002,60,Female,Yes,1.0,Graduate,Self-Employed,33280.0,625.0,176753.0,29,6773.0,Rural,
+APP10003,58,Female,Yes,1.0,Graduate,Self-Employed,65508.0,649.0,297741.0,2,17875.0,Semiurban,N
+APP10004,28,Female,No,2.0,Not Graduate,,68930.0,728.0,277704.0,25,14555.0,Urban,Y
+APP10005,52,Male,Yes,4.0,Graduate,Salaried,16881.0,680.0,95473.0,16,4111.0,Semiurban,Y
+APP10006,37,Female,Yes,2.0,Graduate,Self-Employed,28561.0,706.0,373495.0,22,13140.0,Rural,N
+APP10007,40,Male,No,2.0,Graduate,,54301.0,730.0,239639.0,2,9684.0,Semiurban,Y
+APP10008,59,Male,Yes,4.0,Not Graduate,Salaried,46308.0,652.0,127798.0,26,19572.0,Urban,N
+APP10009,58,Male,,,Not Graduate,Salaried,51698.0,737.0,380766.0,0,4490.0,Rural,N
+APP10010,29,Female,No,1.0,Graduate,Salaried,36645.0,708.0,318824.0,28,15863.0,Rural,Y
+APP10011,34,Male,No,1.0,Graduate,,67829.0,587.0,110900.0,20,,Urban,Y
+APP10012,57,Male,No,2.0,Graduate,Salaried,66000.0,788.0,445490.0,10,16556.0,Semiurban,Y
+APP10013,62,Female,Yes,2.0,Graduate,Salaried,53189.0,642.0,322468.0,0,21873.0,Semiurban,Y
+APP10014,24,Female,No,0.0,Graduate,Salaried,72290.0,556.0,248878.0,18,36692.0,Urban,Y
+APP10015,58,Male,No,0.0,Not Graduate,Salaried,60415.0,602.0,424924.0,2,27208.0,Urban,Y
+APP10016,43,Female,No,1.0,Not Graduate,Salaried,36533.0,603.0,,18,8959.0,Rural,N
+APP10017,47,Male,Yes,4.0,Graduate,Self-Employed,58638.0,684.0,246911.0,23,17129.0,Semiurban,Y
+APP10018,24,Female,Yes,3.0,Graduate,Salaried,34740.0,659.0,177367.0,8,15274.0,Rural,Y
+APP10019,51,Male,Yes,4.0,Graduate,Salaried,67812.0,655.0,314004.0,7,13311.0,Semiurban,N
+APP10020,51,Female,NO,0.0,Graduate,Self-Employed,51101.0,726.0,302426.0,6,23095.0,Semiurban,Y
+APP10021,50,Female,Yes,2.0,Graduate,Salaried,48672.0,705.0,251615.0,6,10418.0,Rural,N
+APP10022,56,Female,No,2.0,Graduate,Salaried,39743.0,704.0,163102.0,3,18003.0,,Y
+APP10023,63,Female,No,2.0,Not Graduate,Salaried,74006.0,711.0,264292.0,7,6912.0,,Y
+APP10024,59,Female,No,2.0,Graduate,Salaried,49218.0,726.0,,20,3553.0,Urban,Y
+APP10025,54,Male,Yes,1.0,Not Graduate,Salaried,44290.0,522.0,103318.0,9,24308.0,Urban,N
+APP10026,65,Male,Yes,0.0,Graduate,Salaried,45662.0,653.0,88101.0,24,22134.0,Rural,N
+APP10027,51,Male,Yes,4.0,Graduate,Salaried,61582.0,516.0,312167.0,25,30263.0,Urban,N
+APP10028,51,Male,Yes,4.0,Graduate,Salaried,,683.0,30000.0,23,30791.0,Semiurban,Y
+APP10029,45,Female,Yes,0.0,Not Graduate,Unemployed,59429.0,680.0,272595.0,16,15996.0,Semiurban,Y
+APP10030,55,Male,Yes,2.0,Graduate,Salaried,59755.0,758.0,197411.0,9,11558.0,Rural,Y
+APP10031,24,Female,Yes,,Graduate,Salaried,90550.0,769.0,393907.0,28,10414.0,Semiurban,Y
+APP10032,43,Male,Yes,3.0,Not Graduate,Salaried,44685.0,695.0,195718.0,6,13433.0,Rural,N
+APP10033,40,Male,Yes,4.0,Not Graduate,Self-Employed,42780.0,,322543.0,14,6846.0,Rural,Y
+APP10034,62,Female,Yes,2.0,Graduate,Self-Employed,37352.0,716.0,206339.0,14,19340.0,Rural,Y
+APP10035,24,Female,Yes,3.0,Graduate,Self-Employed,63088.0,640.0,262512.0,23,3281.0,Rural,Y
+APP10036,49,Female,No,4.0,Graduate,Salaried,72322.0,680.0,331052.0,16,8794.0,Urban,Y
+APP10037,29,Male,Yes,4.0,Not Graduate,Salaried,49949.0,754.0,199119.0,24,8653.0,urban,Y
+APP10038,60,Female,Yes,1.0,Graduate,Self-Employed,36877.0,638.0,359621.0,28,5512.0,Semiurban,N
+APP10039,59,Female,Yes,4.0,Graduate,Salaried,37159.0,740.0,,12,6053.0,Semiurban,Y
+APP10040,31,Male,No,2.0,Graduate,UNEMPLOYED,63711.0,731.0,282405.0,27,24084.0,Rural,Y
+APP10041,60,Female,Yes,0.0,Graduate,Salaried,65379.0,-20.0,351490.0,5,13975.0,Rural,Y
+APP10042,43,Female,No,3.0,Not Graduate,Salaried,61777.0,753.0,322604.0,28,22086.0,Urban,Y
+APP10043,64,Male,Yes,4.0,Not Graduate,Salaried,40021.0,732.0,460809.0,5,19816.0,Urban,Y
+APP10044,53,Male,No,1.0,Graduate,Salaried,,,166022.0,26,19734.0,Urban,Y
+APP10045,22,Male,,2.0,Not Graduate,Self-Employed,54100.0,623.0,98294.0,12,21492.0,Semiurban,Y
+APP10046,30,Female,Yes,1.0,Graduate,Salaried,55936.0,616.0,140623.0,29,13019.0,Semiurban,Y
+APP10047,39,Female,No,0.0,Graduate,Salaried,67686.0,640.0,322649.0,4,8790.0,Urban,N
+APP10048,30,Female,Yes,4.0,Graduate,Salaried,56025.0,721.0,304772.0,14,11782.0,Rural,Y
+APP10049,26,Female,No,0.0,Not Graduate,Self-Employed,64220.0,608.0,261248.0,27,34174.0,Urban,Y
+APP10050,65,Male,Yes,2.0,Graduate,Salaried,53216.0,713.0,126475.0,1,19206.0,Semiurban,Y
+APP10051,60,Female,Yes,0.0,Graduate,Unemployed,57204.0,587.0,334355.0,8,10798.0,Rural,N
+APP10052,40,Male,No,3.0,Graduate,Self-Employed,63363.0,665.0,115282.0,2,17454.0,Urban,Y
+APP10053,30,Female,No,4.0,Graduate,Salaried,25771.0,688.0,377484.0,9,12055.0,Rural,Y
+APP10054,29,Male,Yes,3.0,Not Graduate,Self-Employed,46246.0,850.0,,12,,Rural,Y
+APP10055,62,,No,3.0,Graduate,Unemployed,43533.0,577.0,290310.0,19,14380.0,Rural,N
+APP10056,35,Male,Yes,4.0,Graduate,Salaried,40500.0,790.0,314142.0,7,19950.0,Urban,Y
+APP10057,21,Male,Yes,4.0,Graduate,Salaried,47047.0,691.0,195785.0,4,18170.0,Semiurban,N
+APP10058,38,Male,No,4.0,Graduate,Salaried,78909.0,711.0,50877.0,5,29304.0,Urban,Y
+APP10059,41,Female,Yes,1.0,Graduate,Self-Employed,36415.0,689.0,183701.0,29,5276.0,,Y
+APP10060,49,Male,Yes,2.0,Graduate,Salaried,69429.0,713.0,,29,7165.0,Rural,Y
+APP10061,36,Female,No,4.0,Not Graduate,Self-Employed,21708.0,668.0,90829.0,6,11561.0,Rural,Y
+APP10062,62,Male,Yes,1.0,Not Graduate,Salaried,45972.0,789.0,439460.0,6,16064.0,Rural,Y
+APP10063,49,Female,Yes,3.0,Not Graduate,Salaried,54930.0,646.0,280015.0,1,14163.0,Semiurban,N
+APP10064,65,Male,Yes,0.0,Graduate,Salaried,62552.0,765.0,291766.0,29,21550.0,Rural,Y
+APP10065,37,Male,No,4.0,Graduate,Self-Employed,64802.0,632.0,216008.0,21,5243.0,Rural,Y
+APP10066,50,Male,Yes,3.0,Graduate,Salaried,66280.0,675.0,230984.0,23,30559.0,Rural,Y
+APP10067,37,Female,Yes,3.0,Graduate,Self-Employed,45723.0,600.0,356101.0,9,7239.0,Rural,Y
+APP10068,52,Female,No,4.0,Not Graduate,Salaried,43678.0,714.0,246443.0,19,19754.0,Semiurban,Y
+APP10069,54,Male,Yes,1.0,Graduate,Salaried,67444.0,788.0,308376.0,1,21393.0,Urban,Y
+APP10070,35,Male,Yes,2.0,Graduate,Salaried,48557.0,674.0,228440.0,20,9143.0,Urban,Y
+APP10071,63,Female,No,4.0,Graduate,Unemployed,29038.0,665.0,212363.0,17,1891.0,Rural,N
+APP10072,59,Female,No,0.0,Graduate,Salaried,31601.0,596.0,,10,14471.0,Urban,Y
+APP10073,61,Male,Yes,4.0,Graduate,Self-Employed,35450.0,663.0,32448.0,22,4900.0,urban,Y
+APP10074,30,Male,No,1.0,Graduate,Salaried,60949.0,561.0,221228.0,20,4626.0,Rural,Y
+APP10075,53,Female,No,2.0,Graduate,Self-Employed,54564.0,,256215.0,13,23350.0,Semiurban,N
+APP10076,25,Male,Yes,2.0,Graduate,Salaried,64429.0,697.0,108526.0,5,14498.0,Rural,Y
+APP10077,25,Male,No,3.0,Graduate,Salaried,44309.0,779.0,246208.0,0,10841.0,Urban,Y
+APP10078,64,Male,No,4.0,Not Graduate,Salaried,54854.0,850.0,255913.0,-3,9519.0,Semiurban,Y
+APP10079,27,Male,Yes,1.0,Graduate,Salaried,63261.0,636.0,30000.0,8,30339.0,Semiurban,Y
+APP10080,59,Female,Yes,0.0,Graduate,Salaried,46432.0,788.0,149336.0,9,9224.0,,Y
+APP10081,40,Male,No,2.0,Graduate,Salaried,60222.0,698.0,,21,9340.0,Semiurban,Y
+APP10082,34,Male,No,3.0,Graduate,Salaried,40085.0,669.0,292576.0,7,8202.0,Urban,N
+APP10083,24,Male,Yes,3.0,Not Graduate,Unemployed,45465.0,712.0,123096.0,11,6891.0,Rural,Y
+APP10084,51,Female,No,3.0,Graduate,Salaried,45129.0,685.0,267429.0,22,9424.0,Urban,Y
+APP10085,53,Male,No,1.0,Not Graduate,Unemployed,30475.0,688.0,362465.0,18,2787.0,Semiurban,Y
+APP10086,42,,No,4.0,Not Graduate,Salaried,60766.0,649.0,335478.0,20,7855.0,Rural,N
+APP10087,57,Male,No,0.0,Graduate,Salaried,43551.0,575.0,239519.0,0,11259.0,Semiurban,Y
+APP10088,35,Female,Yes,0.0,Graduate,Salaried,52225.0,564.0,198523.0,13,25576.0,Urban,N
+APP10089,45,Female,Yes,0.0,Graduate,Salaried,60653.0,729.0,180772.0,14,4770.0,Urban,Y
+APP10090,33,Male,Yes,4.0,Graduate,Salaried,60038.0,659.0,301460.0,19,9386.0,Semiurban,Y
+APP10091,47,Male,Yes,0.0,Graduate,Self-Employed,63977.0,635.0,271461.0,4,32255.0,Semiurban,N
+APP10092,27,Male,Yes,3.0,Graduate,Self-Employed,50227.0,681.0,319234.0,4,24863.0,Rural,N
+APP10093,42,Male,No,4.0,Graduate,Salaried,44381.0,740.0,264506.0,23,17296.0,Urban,Y
+APP10094,45,Female,No,3.0,Graduate,Salaried,50565.0,694.0,340064.0,20,8608.0,Semiurban,Y
+APP10095,46,Female,Yes,4.0,Graduate,Salaried,21628.0,631.0,260405.0,25,5621.0,Urban,Y
+APP10096,41,Male,No,0.0,Graduate,Salaried,25952.0,772.0,336316.0,8,4038.0,Semiurban,Y
+APP10097,49,Male,Yes,2.0,Not Graduate,Salaried,28191.0,798.0,345791.0,30,3222.0,Semiurban,N
+APP10098,44,Male,Yes,2.0,Graduate,Salaried,34050.0,717.0,161502.0,8,8172.0,Urban,Y
+APP10099,33,FEMALE,Yes,3.0,Graduate,Salaried,59196.0,753.0,,20,20003.0,Urban,Y
+APP10100,30,Female,Yes,3.0,Not Graduate,Salaried,35701.0,773.0,419784.0,5,8210.0,Urban,Y
+APP10101,50,Male,Yes,2.0,Graduate,Self-Employed,45193.0,765.0,,28,16062.0,Semiurban,N
+APP10102,63, male ,No,1.0,Graduate,Salaried,75386.0,,61407.0,10,14936.0,Urban,
+APP10103,54,Male,No,,Graduate,Salaried,45587.0,725.0,171480.0,24,10162.0,Urban,Y
+APP10104,49,Male,Yes,2.0,Graduate,Unemployed,65275.0,719.0,334906.0,10,29069.0,,Y
+APP10105,62,Male,Yes,1.0,Not Graduate,Unemployed,35195.0,598.0,219236.0,24,17216.0,Urban,Y
+APP10106,61,Male,Yes,2.0,Graduate,Salaried,48302.0,733.0,193673.0,14,,Urban,Y
+APP10107,43,Female,No,3.0,Graduate,,34900.0,578.0,404097.0,1,11718.0,Semiurban,N
+APP10108,25,Male,No,2.0,Graduate,Self-Employed,45897.0,620.0,134798.0,5,8678.0,Urban,N
+APP10109,49,Male,Yes,2.0,Graduate,Salaried,,778.0,162203.0,21,5146.0,Urban,Y
+APP10110,49,Female,NO,0.0,Graduate,Salaried,20908.0,743.0,273253.0,5,8759.0,Urban,N
+APP10111,33,Female,Yes,3.0,Not Graduate,Salaried,59820.0,792.0,292950.0,8,8106.0,Urban,Y
+APP10112,59,Female,,2.0,Graduate,,56279.0,,304598.0,16,14793.0,Urban,Y
+APP10113,60,Female,Yes,0.0,Graduate,Unemployed,41305.0,594.0,350236.0,7,12124.0,Urban,N
+APP10114,35,Female,Yes,1.0,Graduate,Self employed,25971.0,662.0,271844.0,3,3694.0,Rural,N
+APP10115,42,Male,,,Not Graduate,Unemployed,53298.0,688.0,303832.0,19,5185.0,Rural,Y
+APP10116,29,Male,Yes,4.0,Graduate,UNEMPLOYED,42469.0,686.0,221487.0,21,9513.0,Urban,Y
+APP10117,29,Male,Yes,2.0,Graduate,Salaried,56188.0,765.0,256897.0,22,,Urban,Y
+APP10118,32,Female,Yes,4.0,Graduate,,52393.0,653.0,261829.0,29,18734.0,Semiurban,N
+APP10119,37,Female,No,0.0,Not Graduate,Self-Employed,80832.0,706.0,273661.0,3,19457.0,Rural,N
+APP10120,33,Female,Yes,1.0,Graduate,Salaried,47692.0,606.0,334979.0,13,3312.0,Rural,N
+APP10121,27,FEMALE,Yes,4.0,Not Graduate,Salaried,33577.0,714.0,311066.0,7,11757.0,Rural,Y
+APP10122,41,Male,Yes,0.0,Graduate,Salaried,55227.0,680.0,254864.0,27,,Urban,Y
+APP10123,49,Female,Yes,3.0,Not Graduate,Salaried,55960.0,624.0,160996.0,16,17978.0,Semiurban,N
+APP10124,35,Female,No,1.0,Not Graduate,Salaried,76465.0,662.0,257444.0,3,32572.0,Semiurban,N
+APP10125,45,Female,No,1.0,Graduate,Salaried,67032.0,666.0,246918.0,21,17548.0,Semiurban,Y
+APP10126,33,Female,Yes,2.0,Graduate,Salaried,58424.0,660.0,271250.0,1,11668.0,Rural,Y
+APP10127,52,Male,No,1.0,Graduate,Salaried,78339.0,813.0,492718.0,8,5773.0,Urban,N
+APP10128,50,Female,No,4.0,Graduate,Salaried,30602.0,673.0,192385.0,22,1909.0,RURAL,N
+APP10129,64,Male,No,4.0,Graduate,Salaried,40484.0,662.0,296452.0,15,10729.0,Urban,Y
+APP10130,23,,Yes,,Graduate,Salaried,35322.0,523.0,367531.0,23,17367.0,Urban,N
+APP10131,59,Male,Yes,2.0,Not Graduate,Unemployed,44983.0,613.0,260780.0,17,7738.0,RURAL,N
+APP10132,36,Male,Yes,,Graduate,Salaried,27220.0,660.0,507163.0,26,,Rural,N
+APP10133,23,Female,No,1.0,Graduate,Salaried,63433.0,629.0,208416.0,17,24875.0,Semiurban,N
+APP10134,52,Female,Yes,0.0,Graduate,Salaried,48000.0,784.0,285650.0,1,,Rural,Y
+APP10135,0,Male,Yes,4.0,Graduate,Self-Employed,25525.0,668.0,162131.0,2,3230.0,Rural,Y
+APP10136,28,Female,Yes,1.0,Graduate, self-employed ,33720.0,777.0,211332.0,24,7271.0,Semiurban,
+APP10137,65,Male,Yes,1.0,Graduate,Salaried,57643.0,685.0,277383.0,1,22195.0,Rural,N
+APP10138,30,Male,Yes,4.0,Graduate,Salaried,67086.0,683.0,343093.0,11,18081.0,Urban,Y
+APP10139,45,Female,,3.0,Not Graduate,,87941.0,673.0,285100.0,0,36680.0,,Y
+APP10140,30,Male,Yes,,Graduate,Unemployed,104450.0,680.0,388503.0,9,50533.0,Urban,N
+APP10141,26,Female,No,0.0,Not Graduate,Salaried,59459.0,809.0,239554.0,18,25519.0,Semiurban,Y
+APP10142,21,Female,No,2.0,Graduate,Salaried,34188.0,506.0,213461.0,5,18671.0,Rural,Y
+APP10143,21,,Yes,2.0,Graduate,Salaried,13623.0,530.0,547438.0,14,5819.0,Rural,N
+APP10144,42,Male,No,1.0,Graduate,Salaried,56819.0,639.0,,30,27051.0,Urban,Y
+APP10145,40,Female,Yes,3.0,Graduate,Self-Employed,37367.0,681.0,170857.0,2,17420.0,Rural,Y
+APP10146,22,Male,No,4.0,Not Graduate,Unemployed,44524.0,732.0,173631.0,1,18483.0,Urban,N
+APP10147,36,Female,No,1.0,Graduate,Self employed,40982.0,715.0,146305.0,8,18479.0,Rural,N
+APP10148,33,Female,Yes,1.0,Graduate,Self-Employed,49466.0,,353023.0,25,25591.0,Semiurban,Y
+APP10149,46,Male,Yes,1.0,Not Graduate,Salaried,71188.0,756.0,209918.0,12,20474.0,Urban,Y
+APP10150,65,Male,Yes,4.0,Graduate,Unemployed,54827.0,757.0,264010.0,19,20239.0,Rural,Y
+APP10151,52,Male,Yes,0.0,Not Graduate,Salaried,49145.0,694.0,243014.0,1,15111.0,Rural,Y
+APP10152,62,Male,Yes,4.0,Graduate,Salaried,33358.0,,330464.0,22,15862.0,Urban,Y
+APP10153,29,Male,Yes,3.0,Not Graduate,Self-Employed,21856.0,700.0,156858.0,2,5807.0,Urban,N
+APP10154,30,Male,No,2.0,Graduate,Salaried,43246.0,638.0,131687.0,22,19887.0,Urban,N
+APP10155,54,Female,Yes,2.0,Graduate,Self-Employed,51032.0,732.0,274673.0,4,22948.0,Semiurban,N
+APP10156,34,Female,Yes,4.0,Graduate,Unemployed,83823.0,688.0,316106.0,26,44505.0,Semiurban,Y
+APP10157,59,Male,Yes,3.0,Graduate,Self-Employed,54345.0,680.0,286579.0,9,9481.0,Rural,Y
+APP10158,41,Male,Yes,,Not Graduate,Self-Employed,69689.0,790.0,160960.0,5,28211.0,Rural,Y
+APP10159,30,Female,No,0.0,Graduate,Salaried,,496.0,324523.0,10,18429.0,Urban,N
+APP10160,58,Female,Yes,3.0,Graduate,Salaried,30671.0,574.0,168175.0,0,15892.0,Semiurban,N
+APP10161,45,Female,Yes,0.0,Graduate,Self-Employed,34628.0,591.0,192631.0,5,17434.0,Rural,Y
+APP10162,57,FEMALE,Yes,0.0,Not Graduate,Salaried,38946.0,653.0,146165.0,18,13116.0,,N
+APP10163,41,Female,Yes,4.0,Graduate,Self employed,90312.0,661.0,393127.0,9,30668.0,Urban,N
+APP10164,26,Female,Yes,2.0,Not Graduate,Salaried,37215.0,567.0,319676.0,10,4974.0,Urban,N
+APP10165,51,Female,No,3.0,Graduate,Salaried,67093.0,606.0,316549.0,25,36061.0,Urban,Y
+APP10166,26,Female,Yes,1.0,Not Graduate,Salaried,35747.0,615.0,387193.0,3,6345.0,Semiurban,N
+APP10167,50,Male,No,0.0,Graduate,Self-Employed,68768.0,850.0,559391.0,12,28358.0,Semiurban,Y
+APP10168,39,Female,Yes,0.0,Graduate,Self-Employed,58929.0,815.0,61985.0,5,26394.0,Semiurban,Y
+APP10169,56,Female,No,1.0,Graduate,Unemployed,49181.0,649.0,168779.0,14,13309.0,Urban,Y
+APP10170,60,Male,Yes,0.0,Graduate,Salaried,51266.0,653.0,182221.0,10,7977.0,Semiurban,N
+APP10171,39,Male,Yes,2.0,Not Graduate,Salaried,40214.0,594.0,156410.0,1,5810.0,Urban,Y
+APP10172,60,Female,NO,1.0,Not Graduate,Salaried,60029.0,537.0,131466.0,2,28709.0,Semiurban,Y
+APP10173,25,,No,2.0,Graduate,Salaried,43810.0,671.0,217038.0,26,13379.0,Urban,N
+APP10174,25,Female,,2.0,Not Graduate,Salaried,29939.0,605.0,116174.0,1,2846.0,Rural,Y
+APP10175,65,Female,No,1.0,Graduate,,28997.0,674.0,286855.0,24,11846.0,Semiurban,Y
+APP10176,46,Female,No,2.0,Graduate,Salaried,55107.0,560.0,255687.0,28,9648.0,Urban,N
+APP10177,41,Male,Yes,0.0,Graduate,,80424.0,623.0,302913.0,14,39263.0,Rural,N
+APP10178,28,Male,,1.0,Graduate,Self-Employed,54880.0,691.0,305850.0,9,11239.0,Rural,N
+APP10179,34,Male,Yes,4.0,Graduate,UNEMPLOYED,49865.0,707.0,316331.0,24,7487.0,Urban,N
+APP10180,51,Male,Yes,,Graduate,Salaried,57145.0,711.0,208925.0,30,5282.0,Urban,Y
+APP10181,57,Female,,2.0,Graduate,Salaried,75508.0,581.0,483326.0,3,23088.0,Urban,N
+APP10182,62,Female,No,4.0,Not Graduate,Self-Employed,55949.0,,275787.0,29,15407.0,Semiurban,Y
+APP10183,39,Male,Yes,2.0,Not Graduate,Self-Employed,44603.0,620.0,45127.0,29,18986.0,Semiurban,N
+APP10184,41,Male,Yes,0.0,Graduate,Self-Employed,71913.0,727.0,139739.0,4,20301.0,Semiurban,Y
+APP10185,28,Female,Yes,4.0,Graduate,Salaried,59718.0,679.0,58545.0,1,13252.0,Semiurban,Y
+APP10186,24,Female,Yes,2.0,Not Graduate,Salaried,79644.0,577.0,251907.0,22,14402.0,Semiurban,Y
+APP10187,40,Female,No,3.0,Graduate,Unemployed,55298.0,656.0,236601.0,2,10455.0,Urban,Y
+APP10188,47,Male,No,3.0,Not Graduate,Salaried,29960.0,707.0,198473.0,18,15397.0,Urban,Y
+APP10189,25,Female,Yes,1.0,Graduate,Salaried,27373.0,726.0,471202.0,2,3628.0,Rural,N
+APP10190,39,Female,,3.0,Graduate,Unemployed,81717.0,669.0,310388.0,21,44461.0,Rural,Y
+APP10191,49,Female, Yes ,2.0,Graduate,Salaried,83026.0,795.0,329871.0,7,17723.0,Rural,N
+APP10192,57,Female,yes,1.0,Not Graduate,Self-Employed,48769.0,756.0,147582.0,2,4594.0,Rural,Y
+APP10193,63,Female,Yes,1.0,Not Graduate,,45103.0,661.0,140094.0,2,7863.0,Semiurban,N
+APP10194,36,Male,Yes,3.0,Graduate,Salaried,78306.0,736.0,254049.0,5,6202.0,Rural,Y
+APP10195,38,Male,Yes,1.0,Not Graduate,Self-Employed,32073.0,825.0,269031.0,16,14273.0,Rural,Y
+APP10196,60,Male,Yes,0.0,Not Graduate,Salaried,35895.0,827.0,45806.0,2,10994.0,Rural,Y
+APP10197,52,Female,No,4.0,Graduate,Self-Employed,63580.0,588.0,230166.0,24,13892.0,Urban,N
+APP10198,33,Female,No,1.0,Not Graduate,Unemployed,44897.0,611.0,251548.0,18,17107.0,Urban,N
+APP10199,51,Male,,3.0,Graduate,Self-Employed,51908.0,791.0,226334.0,9,18963.0,,Y
+APP10200,28,Male,No,3.0,Graduate,Salaried,49058.0,601.0,160527.0,30,25507.0,Semiurban,N
+APP10201,41,Male,No,4.0,Graduate,Self-Employed,58076.0,581.0,190651.0,20,30817.0,Rural,Y
+APP10202,34,Male,Yes,3.0,Not Graduate,Unemployed,77335.0,644.0,230545.0,20,30187.0,Urban,Y
+APP10203,65,Female,Yes,3.0,Not Graduate,Self-Employed,53631.0,712.0,259988.0,5,24612.0,Rural,Y
+APP10204,22,Female,No,4.0,Graduate,Salaried,63591.0,672.0,316527.0,22,28375.0,Rural,Y
+APP10205,59,Male,No,4.0,Graduate,Salaried,15097.0,,368894.0,17,4463.0,Rural,N
+APP10206,33,Male,Yes,0.0,Graduate,Self-Employed,51123.0,629.0,217622.0,30,20563.0,Urban,N
+APP10207,22,Female,No,3.0,Not Graduate,Salaried,36822.0,627.0,199823.0,14,,Urban,N
+APP10208,50,Female,Yes,0.0,Not Graduate,Salaried,30061.0,614.0,298142.0,21,12896.0,Urban,Y
+APP10209,51,Male,No,4.0,Graduate,Unemployed,36193.0,850.0,317193.0,10,19215.0,Rural,Y
+APP10210,27,Male,No,0.0,Graduate,Unemployed,45986.0,702.0,202238.0,1,4253.0,Rural,N
+APP10211,22,Male,Yes,1.0,Graduate,Unemployed,68486.0,747.0,336943.0,3,32055.0,Semiurban,N
+APP10212,26,Male,Yes,0.0,Graduate,Salaried,28125.0,643.0,357754.0,26,14526.0,Urban,N
+APP10213,39,Female,Yes,3.0,Graduate,Salaried,52551.0,666.0,392086.0,22,8571.0,Semiurban,N
+APP10214,26,Female,No,,Graduate,Salaried,43285.0,626.0,445615.0,11,13522.0,Rural,N
+APP10215,52,Female,No,0.0,Graduate,Salaried,46102.0,481.0,154694.0,21,23693.0,Semiurban,N
+APP10216,24,Male,No,2.0,Graduate,UNEMPLOYED,70050.0,577.0,251529.0,0,37134.0,Urban,Y
+APP10217,56,Male,Yes,4.0,Not Graduate,Salaried,61686.0,544.0,251241.0,1,7029.0,Semiurban,Y
+APP10218,60,Male,Yes,2.0,Graduate,Salaried,76073.0,,239212.0,15,17079.0,Semiurban,Y
+APP10219,53,Female,Yes,2.0,Graduate,Salaried,49219.0,590.0,178581.0,19,,Semiurban,N
+APP10220,63,Female,Yes,3.0,Not Graduate,Salaried,39473.0,779.0,86588.0,29,6346.0,Rural,Y
+APP10221,63,,Yes,,Not Graduate,Self-Employed,47971.0,677.0,260195.0,23,10188.0,Urban,Y
+APP10222,23,Female,,1.0,Graduate,Self-Employed,56365.0,777.0,165481.0,7,3475.0,Semiurban,Y
+APP10223,36,Male, Yes ,,Graduate,Salaried,55178.0,711.0,259459.0,25,6994.0,Rural,Y
+APP10224,55,Female,No,0.0,Graduate,Salaried,32481.0,739.0,162655.0,15,10757.0,Urban,Y
+APP10225,36,Male,No,1.0,Graduate,Salaried,53629.0,612.0,,25,20194.0,Urban,Y
+APP10226,54,Female,No,3.0,Graduate,Salaried,56108.0,719.0,275773.0,5,21010.0,Urban,Y
+APP10227,55,Female,Yes,1.0,Graduate,Unemployed,97315.0,735.0,266601.0,0,42739.0,Semiurban,N
+APP10228,65,Male,No,0.0,Graduate,Self-Employed,85783.0,637.0,313721.0,1,22101.0,Urban,N
+APP10229,35,Male,No,0.0,Graduate,Salaried,36642.0,722.0,490445.0,30,6843.0,Rural,Y
+APP10230,36,Male,Yes,4.0,Graduate,Self-Employed,46827.0,722.0,280502.0,2,,Urban,Y
+APP10231,22,Male,No,1.0,Graduate,Salaried,25658.0,639.0,303359.0,29,3934.0,Rural,N
+APP10232,33,Female,No,0.0,Graduate,Salaried,41367.0,596.0,131468.0,22,8530.0,Semiurban,N
+APP10233,33,Female,Yes,3.0,Graduate,Salaried,57681.0,591.0,108440.0,4,8024.0,Rural,N
+APP10234,41,Female,Yes,2.0,Not Graduate,Salaried,73705.0,686.0,424111.0,26,4428.0,Semiurban,Y
+APP10235,39,Male,Yes,2.0,Graduate,Salaried,38876.0,705.0,148417.0,4,,Semiurban,Y
+APP10236,59,Female,Yes,4.0,Graduate,Self-Employed,40225.0,621.0,135166.0,4,15408.0,Urban,Y
+APP10237,55,Male,No,1.0,Graduate,Unemployed,13349.0,682.0,245699.0,17,,Semiurban,N
+APP10238,53,Male,Yes,2.0,Graduate,Salaried,49072.0,723.0,240079.0,8,25412.0,,Y
+APP10239,21,Female,Yes,3.0,Not Graduate,Self-Employed,32877.0,726.0,150724.0,9,14765.0,Urban,Y
+APP10240,42,Male,Yes,3.0,Not Graduate,Salaried,42470.0,796.0,216453.0,6,14180.0,Rural,Y
+APP10241,53,Female,Yes,1.0,Graduate,Salaried,36217.0,776.0,385231.0,18,,Rural,Y
+APP10242,32,Male,Yes,3.0,Graduate,Salaried,,605.0,,0,16702.0,Urban,Y
+APP10243,40,Male,Yes,3.0,Graduate,Salaried,20361.0,,96696.0,7,1645.0,Semiurban,Y
+APP10244,53,Female,Yes,0.0,Graduate,Salaried,25593.0,640.0,353685.0,17,,Urban,N
+APP10245,56,Female,Yes,0.0,Graduate,Unemployed,90326.0,758.0,304153.0,15,22142.0,Urban,
+APP10246,59,Female,No,3.0,Not Graduate,Self-Employed,28826.0,685.0,181743.0,21,7607.0,Semiurban,Y
+APP10247,40,Male,No,0.0,Not Graduate,Salaried,32258.0,649.0,75962.0,6,6126.0,Rural,Y
+APP10248,38,Male,Yes,4.0,Graduate,Self-Employed,85064.0,544.0,168091.0,20,33423.0,Urban,N
+APP10249,38,Male,Yes,0.0,Graduate,Salaried,104291.0,667.0,243983.0,23,49066.0,Semiurban,Y
+APP10250,51,Male,Yes,4.0,Graduate,Self-Employed,30912.0,563.0,378224.0,12,13424.0,RURAL,N
+APP10251,39,Female,Yes,3.0,Graduate,Salaried,45372.0,753.0,135976.0,7,16510.0,Semiurban,Y
+APP10252,39,Male,Yes,2.0,Graduate,Salaried,58148.0,794.0,240703.0,17,18559.0,Urban,Y
+APP10253,28,Male,No,1.0,Not Graduate,Self-Employed,83117.0,620.0,324266.0,17,5448.0,Semiurban,Y
+APP10254,42,,No,1.0,Not Graduate,Salaried,34237.0,703.0,30000.0,2,14087.0,Rural,Y
+APP10255,31,Male,Yes,,Graduate,UNEMPLOYED,47585.0,626.0,363716.0,17,15346.0,Rural,N
+APP10256,44,Female,No,3.0,Graduate,Salaried,65992.0,633.0,119930.0,4,12233.0,Semiurban,N
+APP10257,60,,Yes,1.0,Graduate,Salaried,59826.0,738.0,286520.0,17,12798.0,Urban,Y
+APP10258,55,Female,Yes,2.0,Not Graduate,Salaried,45229.0,677.0,277135.0,28,23420.0,Rural,Y
+APP10259,42,Female,Yes,4.0,Graduate,Salaried,49591.0,810.0,369305.0,16,17961.0,Rural,Y
+APP10260,64,Male,Yes,1.0,Graduate,Self-Employed,27252.0,644.0,310602.0,23,7847.0,Semiurban,Y
+APP10261,65,Male,No,,Graduate,Salaried,47713.0,755.0,,9,17199.0,Rural,Y
+APP10262,40,Female,Yes,0.0,Graduate,Salaried,47205.0,687.0,163674.0,28,12126.0,Rural,Y
+APP10263,55,FEMALE,No,4.0,Graduate,Salaried,56179.0,740.0,265203.0,25,16016.0,Urban,Y
+APP10264,36,Female,Yes,0.0,Graduate,Self-Employed,42004.0,646.0,228552.0,28,8197.0,Semiurban,Y
+APP10265,60,Male,No,1.0,Graduate,Self-Employed,60488.0,676.0,302537.0,22,16327.0,Semiurban,Y
+APP10266,37,Male,No,2.0,Not Graduate,Salaried,70229.0,671.0,336830.0,20,27586.0,Semiurban,N
+APP10267,32,Male,Yes,1.0,Graduate,Salaried,54798.0,617.0,316930.0,16,3834.0,Semiurban,N
+APP10268,27,Male,Yes,0.0,Graduate,Salaried,58332.0,730.0,226430.0,28,26104.0,Rural,Y
+APP10269,58,Female,No,3.0,Not Graduate,Salaried,52957.0,729.0,46903.0,26,10141.0,Urban,Y
+APP10270,34,Male,Yes,0.0,Graduate,Salaried,52002.0,725.0,199897.0,12,,Semiurban,Y
+APP10271,57,Male,Yes,4.0,Graduate,Salaried,39012.0,795.0,295800.0,2,14488.0,Urban,Y
+APP10272,24,Male,No,0.0,Graduate,Self-Employed,57697.0,789.0,130051.0,0,21712.0,Semiurban,Y
+APP10273,43,Male,Yes,1.0,Graduate,,50249.0,652.0,319440.0,7,17791.0,Semiurban,Y
+APP10274,40,Female,Yes,4.0,Not Graduate,Self-Employed,89677.0,708.0,349923.0,1,47489.0,Urban,Y
+APP10275,40,Female,Yes,0.0,Graduate,Salaried,80320.0,633.0,263955.0,6,24431.0,Rural,N
+APP10276,28,Female,Yes,0.0,Graduate,Salaried,58945.0,682.0,30000.0,3,24531.0,Urban,N
+APP10277,24,Male,Yes,3.0,Graduate,Self-Employed,38265.0,635.0,109410.0,30,15410.0,Urban,Y
+APP10278,36,Male,Yes,0.0,Graduate,Self-Employed,31977.0,802.0,457481.0,2,5376.0,Semiurban,Y
+APP10279,42,Male,Yes,4.0,Graduate,Salaried,73441.0,707.0,189881.0,19,14075.0,Rural,Y
+APP10280,56,Male,Yes,2.0,Not Graduate,Self-Employed,56729.0,664.0,31744.0,10,14863.0,Urban,N
+APP10281,41,Female,Yes,4.0,Not Graduate,Salaried,60643.0,770.0,385877.0,5,11452.0,Semiurban,N
+APP10282,32,Female,No,1.0,Not Graduate,Salaried,20597.0,517.0,251469.0,21,4807.0,Semiurban,N
+APP10283,32,Female,Yes,0.0,Graduate,Self-Employed,68694.0,529.0,371543.0,30,16863.0, semiurban ,N
+APP10284,48,Male,Yes,4.0,Graduate,Self-Employed,60180.0,740.0,280465.0,24,21179.0,Urban,Y
+APP10285,40,Male,Yes,3.0,Not Graduate,Salaried,32012.0,685.0,,30,5120.0,Urban,N
+APP10286,61,female,No,4.0,Graduate,Unemployed,43513.0,,289931.0,18,19674.0,,Y
+APP10287,40,Male,Yes,1.0,Graduate,Self-Employed,56747.0,581.0,326724.0,20,15252.0,Urban,N
+APP10288,46,Female,Yes,2.0,Not Graduate,Salaried,52944.0,678.0,,4,21343.0,Rural,N
+APP10289,23,Male,No,2.0,Graduate,Salaried,46741.0,830.0,356811.0,26,4240.0,Urban,Y
+APP10290,29,Female,Yes,2.0,Graduate,Salaried,50137.0,742.0,76163.0,23,14288.0,Semiurban,Y
+APP10291,59,Female,No,1.0,Not Graduate,Salaried,47464.0,693.0,299133.0,7,3043.0,Urban,Y
+APP10292,36,Female,No,1.0,Graduate,Self-Employed,54746.0,647.0,375563.0,10,21239.0,Rural,Y
+APP10293,39,Male,No,3.0,Graduate,Salaried,78487.0,650.0,382297.0,18,17413.0,RURAL,N
+APP10294,47,Female,Yes,,Graduate,Self-Employed,12000.0,520.0,203073.0,0,6296.0,Urban,N
+APP10295,23,Female,Yes,1.0,Not Graduate,Salaried,47737.0,699.0,378144.0,25,10123.0,Urban,Y
+APP10296,43,Female,Yes,1.0,Graduate,,55177.0,743.0,352052.0,8,18313.0,Urban,N
+APP10297,36,Male,,0.0,Not Graduate,Self-Employed,57328.0,,532977.0,2,10244.0,,N
+APP10298,27,Male,No,0.0,Graduate, self-employed ,45306.0,630.0,167500.0,10,16313.0,Rural,Y
+APP10299,39,Female,No,2.0,Graduate,Self-Employed,20379.0,593.0,,25,5778.0,Semiurban,N
+APP10300,41,Male,Yes,0.0,Graduate,Self-Employed,57904.0,608.0,216327.0,8,13626.0,Rural,Y
+APP10301,29,Male,No,1.0,Graduate,Salaried,83092.0,684.0,196076.0,16,12617.0,Urban,Y
+APP10302,45,Male,Yes,2.0,Graduate,Self-Employed,24390.0,524.0,152098.0,25,2580.0,Rural,N
+APP10303,54,Male,No,4.0,Graduate,Unemployed,67549.0,726.0,30000.0,1,7426.0,Semiurban,Y
+APP10304,33,Male,Yes,0.0,Graduate,Salaried,46087.0,737.0,202183.0,23,25326.0,Semiurban,Y
+APP10305,64,Male,Yes,2.0,Graduate,Salaried,50896.0,661.0,290629.0,8,13037.0,Rural,Y
+APP10306,48,Male,Yes,,Not Graduate,Unemployed,33048.0,494.0,195746.0,21,1684.0,Rural,N
+APP10307,55,Male,No,2.0,Not Graduate,Salaried,45980.0,605.0,462892.0,5,24207.0,Rural,N
+APP10308,24,Male,NO,2.0,Graduate,Salaried,75401.0,772.0,251471.0,4,4523.0,,Y
+APP10309,55,Male,Yes,3.0,Graduate,Salaried,62488.0,472.0,392013.0,24,16203.0,Semiurban,N
+APP10310,36,Male,Yes,2.0,Graduate,Salaried,83182.0,654.0,278756.0,25,34000.0,Rural,Y
+APP10311,52,Male,Yes,4.0,Graduate,Salaried,73193.0,591.0,340905.0,30,37131.0,Rural,N
+APP10312,57,Male,No,0.0,Graduate,Salaried,59904.0,740.0,280717.0,20,24348.0,Rural,Y
+APP10313,32,Male,Yes,,Graduate,Unemployed,,629.0,400566.0,14,23501.0,,Y
+APP10314,32,Male,Yes,0.0,Graduate,Salaried,59902.0,710.0,256153.0,6,32181.0,Urban,Y
+APP10315,23,Male,No,1.0,Graduate,Salaried,66904.0,722.0,304573.0,9,4661.0,Semiurban,Y
+APP10316,48,Female,Yes,0.0,Not Graduate,Self-Employed,46662.0,818.0,290297.0,20,25358.0,Urban,Y
+APP10317,55,Male,Yes,,Graduate,Self-Employed,,665.0,218289.0,10,25253.0,Urban,Y
+APP10318,39,Female,Yes,1.0,Graduate,Salaried,39446.0,708.0,294548.0,14,20294.0,Semiurban,N
+APP10319,28,Female,Yes,4.0,Graduate,Salaried,69813.0,569.0,495782.0,5,12384.0,Semiurban,N
+APP10320,35,Female,Yes,4.0,Graduate,Self-Employed,30791.0,769.0,220256.0,13,3733.0,Semiurban,N
+APP10321,39,Female,Yes,0.0,Graduate,Self-Employed,66082.0,623.0,5000000.0,7,25221.0,Rural,Y
+APP10322,62,Female,Yes,4.0,Graduate,Salaried,48568.0,638.0,388356.0,3,14956.0,Rural,N
+APP10323,26,Female,No,1.0,Graduate,Salaried,73082.0,678.0,375428.0,4,22771.0,Semiurban,N
+APP10324,36,Female,No,2.0,Graduate,Self employed,65516.0,563.0,251289.0,16,33564.0, semiurban ,N
+APP10325,49,Male,No,1.0,Graduate,Self-Employed,84772.0,697.0,30000.0,11,30521.0,Rural,Y
+APP10326,31,Female,Yes,,Graduate,Salaried,65154.0,753.0,306837.0,3,13391.0,Urban,Y
+APP10327,60,Male,Yes,3.0,Not Graduate,Self-Employed,23703.0,702.0,30000.0,15,5927.0,Rural,N
+APP10328,61,Male,No,3.0,Not Graduate,Self-Employed,50795.0,561.0,411693.0,5,5930.0,Rural,N
+APP10329,38,Female,No,2.0,Not Graduate,Self-Employed,30904.0,671.0,268642.0,0,4517.0,Rural,N
+APP10330,54,Female,Yes,3.0,Graduate, self-employed ,42671.0,736.0,359964.0,4,5192.0,Urban,N
+APP10331,55,Male,Yes,3.0,Graduate,,79202.0,539.0,150768.0,13,36048.0,Semiurban,N
+APP10332,51,Male,Yes,0.0,Graduate,Salaried,63476.0,,79224.0,29,25545.0,Rural,Y
+APP10333,29,Female,Yes,1.0,Not Graduate,Salaried,39419.0,746.0,278683.0,7,12424.0,Urban,N
+APP10334,23,Female,Yes,0.0,Not Graduate,Self-Employed,33753.0,700.0,246304.0,8,8006.0,Urban,Y
+APP10335,36,Male,Yes,3.0,Not Graduate,Salaried,52590.0,711.0,195931.0,7,20208.0,Semiurban,N
+APP10336,26,Female,No,,Graduate,Salaried,30102.0,819.0,259313.0,11,13740.0,Semiurban,Y
+APP10337,34,Male,Yes,3.0,Graduate,Salaried,39919.0,715.0,,22,19585.0,Rural,Y
+APP10338,49,Male,Yes,2.0,Not Graduate,Self-Employed,57616.0,729.0,341798.0,9,18639.0,Semiurban,Y
+APP10339,47,Male,Yes,1.0,Graduate,Self-Employed,72796.0,850.0,365445.0,20,33482.0,Rural,Y
+APP10340,30,Female,No,0.0,Graduate,,62958.0,664.0,342833.0,27,19243.0,Urban,N
+APP10341,21,Male,No,4.0,Graduate,Salaried,12000.0,620.0,412741.0,29,3447.0,Semiurban,N
+APP10342,31,Male,Yes,1.0,Graduate,Salaried,57479.0,712.0,229092.0,17,27746.0,Urban,Y
+APP10343,41,Male,Yes,0.0,Graduate,Unemployed,53297.0,713.0,30000.0,22,12961.0,Urban,Y
+APP10344,56,Male,No,1.0,Graduate,Self-Employed,59450.0,640.0,229256.0,28,14741.0,Urban,Y
+APP10345,37,Female,No,4.0,Not Graduate,Salaried,81092.0,603.0,339291.0,24,16418.0,Rural,N
+APP10346,33,Male,Yes,1.0,Not Graduate,Salaried,14862.0,850.0,143322.0,9,4598.0,Semiurban,Y
+APP10347,45,Female,No,4.0,Not Graduate,Self-Employed,41360.0,705.0,230600.0,4,13335.0,Urban,N
+APP10348,24,Male,Yes,2.0,Graduate,UNEMPLOYED,62636.0,625.0,173905.0,3,23816.0,Urban,N
+APP10349,31,Male,Yes,4.0,Graduate,Unemployed,23531.0,749.0,415223.0,27,6242.0,Semiurban,Y
+APP10350,22,Male,Yes,3.0,Graduate,Salaried,78567.0,672.0,332440.0,17,12486.0,Rural,Y
+APP10351,44,Male,Yes,0.0,Not Graduate,Salaried,58630.0,661.0,321669.0,9,28343.0,Rural,Y
+APP10352,40,Female,Yes,2.0,Graduate,Salaried,67239.0,722.0,318376.0,10,14994.0,,Y
+APP10353,47,Male,Yes,2.0,Not Graduate,Salaried,41723.0,583.0,245903.0,8,21340.0,Rural,N
+APP10354,48,Female,No,1.0,Graduate,Salaried,66648.0,706.0,271731.0,24,10242.0,Semiurban,Y
+APP10355,38,Female,Yes,2.0,Graduate,Self-Employed,71232.0,823.0,119630.0,18,23509.0,Rural,Y
+APP10356,60,Male,No,0.0,Not Graduate,Salaried,56192.0,715.0,30000.0,27,17886.0,Urban,Y
+APP10357,62,Male,Yes,3.0,Graduate,UNEMPLOYED,56219.0,652.0,266509.0,9,26104.0,Semiurban,N
+APP10358,25,Female,Yes,4.0,Not Graduate,Self-Employed,56866.0,642.0,285639.0,14,6791.0,Rural,N
+APP10359,62,Male,No,0.0,Graduate,Self-Employed,36460.0,649.0,383019.0,3,18411.0,Urban,N
+APP10360,29,Male,,2.0,Graduate,Salaried,49344.0,661.0,422847.0,30,15579.0,Rural,N
+APP10361,32,Male,No,3.0,Graduate,Salaried,49255.0,652.0,422700.0,15,16897.0,Urban,N
+APP10362,44,Male,No,0.0,Not Graduate,Salaried,58901.0,749.0,140217.0,17,17970.0,Rural,Y
+APP10363,22,Male,Yes,1.0,Graduate,Salaried,69997.0,999.0,211251.0,12,4761.0,Rural,N
+APP10364,37,Female,Yes,1.0,Not Graduate,Self-Employed,32946.0,745.0,302837.0,8,9836.0,Rural,Y
+APP10365,29,Female,Yes,0.0,Not Graduate,Salaried,49750.0,652.0,528510.0,29,9043.0,Rural,N
+APP10366,42,Female,Yes,4.0,Graduate,Salaried,78666.0,708.0,412811.0,15,17412.0,Urban,Y
+APP10367,57,Male,Yes,2.0,Not Graduate,Self-Employed,38615.0,595.0,373134.0,20,14463.0,Semiurban,N
+APP10368,62,Male,Yes,3.0,Not Graduate,Salaried,37199.0,780.0,207343.0,1,11117.0,,Y
+APP10369,30,Female,No,2.0,Graduate,Salaried,55642.0,773.0,152848.0,8,5376.0,Urban,
+APP10370,45,female,No,4.0,Not Graduate,Salaried,,752.0,336780.0,24,5814.0,urban,Y
+APP10371,42,Male,No,4.0,Graduate,Unemployed,52206.0,566.0,128927.0,2,7457.0,Urban,N
+APP10372,39,Female,,3.0,Graduate,Self-Employed,75921.0,742.0,223772.0,3,11042.0,Rural,Y
+APP10373,49,Male,Yes,1.0,Graduate,Salaried,67422.0,710.0,237374.0,25,23878.0,Urban,Y
+APP10374,65,Female,Yes,2.0,Not Graduate,Self-Employed,67153.0,560.0,425220.0,9,9328.0,Semiurban,N
+APP10375,39,Male,No,4.0,Graduate,Salaried,61974.0,678.0,210983.0,8,30421.0,Semiurban,Y
+APP10376,23,Male,No,2.0,Graduate,Salaried,93898.0,707.0,30000.0,17,14543.0,Semiurban,Y
+APP10377,62,Female,Yes,2.0,Graduate,Salaried,48307.0,722.0,305489.0,6,,Rural,Y
+APP10378,62,Male,Yes,0.0,Graduate,Salaried,15937.0,693.0,173108.0,1,7775.0,Rural,Y
+APP10379,35,MALE,Yes,4.0,Not Graduate,Salaried,80877.0,702.0,254689.0,0,15986.0,Semiurban,Y
+APP10380,43,Male,Yes,3.0,Not Graduate,Unemployed,43761.0,791.0,240462.0,2,11497.0,Rural,Y
+APP10381,59,,Yes,1.0,Graduate,Salaried,53942.0,772.0,219893.0,4,28563.0,Urban,Y
+APP10382,43,Female,Yes,2.0,Graduate,Self-Employed,75572.0,465.0,,21,39463.0,Rural,N
+APP10383,42,Female,Yes,2.0,Not Graduate,,23159.0,656.0,81385.0,9,9436.0,Urban,Y
+APP10384,62,Female,No,0.0,Graduate,Salaried,29470.0,668.0,,2,2489.0,Urban,Y
+APP10385,58,Female,Yes,4.0,Graduate,Salaried,23177.0,549.0,325244.0,0,8035.0,Urban,N
+APP10386,43,,No,4.0,Not Graduate,Salaried,37706.0,687.0,182451.0,14,20532.0,urban,Y
+APP10387,28,Female,No,4.0,Not Graduate,Salaried,,774.0,73031.0,26,31362.0,Rural,Y
+APP10388,40,Male,Yes,1.0,Graduate,Salaried,61435.0,599.0,323541.0,10,6328.0,Urban,Y
+APP10389,51,Female,No,1.0,Graduate,Unemployed,56973.0,705.0,373540.0,1,14128.0,Rural,Y
+APP10390,33,,Yes,0.0,Not Graduate,Self-Employed,26570.0,611.0,245051.0,7,,Semiurban,N
+APP10391,45,Male,Yes,3.0,Graduate,Salaried,12000.0,630.0,34307.0,15,1378.0,Urban,Y
+APP10392,50,Female,Yes,1.0,Graduate, self-employed ,52978.0,791.0,327657.0,5,21053.0,Semiurban,Y
+APP10393,24,Male,No,4.0,Not Graduate,Salaried,43508.0,639.0,67412.0,30,8133.0,Urban,Y
+APP10394,46,Male,No,4.0,Graduate,Unemployed,60269.0,715.0,283968.0,23,13406.0,Urban,Y
+APP10395,54,Male,Yes,0.0,Graduate,Salaried,64635.0,,152379.0,10,6152.0,Semiurban,N
+APP10396,30,Female,Yes,4.0,Graduate,,54488.0,820.0,,29,16291.0,RURAL,Y
+APP10397,45,Male,Yes,0.0,Graduate,Self-Employed,65682.0,725.0,201390.0,10,8478.0,Semiurban,Y
+APP10398,52,Male,No,2.0,Graduate,Salaried,56126.0,666.0,229837.0,4,14932.0,Urban,N
+APP10399,22,Male,Yes,2.0,Graduate,Salaried,61541.0,723.0,179137.0,29,7488.0,Rural,Y
+APP10400,49,Male,Yes,4.0,Graduate,Self-Employed,39316.0,574.0,314757.0,29,20717.0,Rural,N
+APP10401,32,Male,No,3.0,Not Graduate,Salaried,48767.0,769.0,200932.0,9,5974.0,Urban,Y
+APP10402,38,Female,Yes,4.0,Graduate,Salaried,55542.0,656.0,357821.0,18,17270.0,Rural,N
+APP10403,50,,Yes,2.0,Graduate,Salaried,66770.0,665.0,280929.0,5,,Rural,N
+APP10404,21,,Yes,4.0,Graduate,Salaried,44913.0,643.0,173269.0,19,3960.0,Semiurban,N
+APP10405,21,Female,Yes,4.0,Graduate,Unemployed,61381.0,636.0,154747.0,21,9278.0,Urban,Y
+APP10406,41,Female,Yes,4.0,Not Graduate,Salaried,47215.0,732.0,68775.0,22,3654.0,Semiurban,Y
+APP10407,63,Male,Yes,2.0,Graduate,Self-Employed,49884.0,699.0,281981.0,17,5971.0,Semiurban,Y
+APP10408,21,Female,Yes,1.0,Graduate,Salaried,66931.0,729.0,210995.0,21,19861.0,Urban,Y
+APP10409,56,Female,No,4.0,Not Graduate,Self-Employed,16125.0,679.0,30000.0,17,6062.0,Urban,Y
+APP10410,24,,Yes,3.0,Graduate,Unemployed,28663.0,718.0,191071.0,25,2685.0,Urban,Y
+APP10411,43,,No,4.0,Graduate,Self employed,25321.0,649.0,150886.0,5,6850.0,Urban,N
+APP10412,40,Male,Yes,2.0,Not Graduate,Unemployed,12000.0,847.0,423325.0,14,,Rural,N
+APP10413,42,,No,4.0,Graduate,Self-Employed,39791.0,562.0,62694.0,12,6650.0,Urban,N
+APP10414,24,Female,Yes,3.0,Not Graduate,Self-Employed,65490.0,775.0,91451.0,16,15458.0,Semiurban,Y
+APP10415,54,Male,No,3.0,Not Graduate,Salaried,46872.0,783.0,372097.0,4,4027.0,Semiurban,Y
+APP10416,33,Male,Yes,0.0,Not Graduate,Self-Employed,55560.0,616.0,399244.0,10,8893.0,Urban,N
+APP10417,55,Female,Yes,2.0,Graduate,Salaried,71606.0,,168052.0,29,20291.0,Rural,Y
+APP10418,50,Female,Yes,3.0,Not Graduate,Unemployed,75898.0,755.0,180471.0,3,41381.0,Rural,N
+APP10419,45,Male,Yes,3.0,Graduate,Unemployed,50756.0,,317786.0,19,27821.0,Semiurban,Y
+APP10420,34,Male,No,4.0,Graduate,Salaried,76365.0,682.0,30000.0,20,41223.0,Rural,Y
+APP10421,50,Male,No,,Not Graduate,Unemployed,53658.0,664.0,45269.0,14,14034.0,Urban,
+APP10422,65,FEMALE,No,1.0,Graduate,Self-Employed,36927.0,664.0,219119.0,1,3336.0,Rural,N
+APP10423,-5,Female,Yes,4.0,Not Graduate,Salaried,,709.0,420488.0,1,8747.0,Rural,Y
+APP10424,62,Female,No,4.0,Graduate,Salaried,25350.0,785.0,202070.0,8,4281.0,Semiurban,Y
+APP10425,30,Male,No,0.0,Graduate,Salaried,36014.0,694.0,261103.0,3,2055.0,Rural,Y
+APP10426,47,Male,Yes,1.0,Graduate,Salaried,45556.0,612.0,374717.0,2,4447.0,Rural,N
+APP10427,38,Female,Yes,4.0,Not Graduate,Salaried,66465.0,742.0,481757.0,4,18384.0, semiurban ,N
+APP10428,64,Female,No,0.0,Graduate,UNEMPLOYED,82974.0,749.0,186547.0,5,18240.0,Urban,Y
+APP10429,63,,Yes,,Graduate,Salaried,27121.0,729.0,248148.0,25,3802.0,Urban,N
+APP10430,60,Female,Yes,0.0,Graduate,Self-Employed,59071.0,736.0,,19,24104.0,Urban,Y
+APP10431,28,Male,No,0.0,Not Graduate,,33270.0,660.0,82558.0,0,7604.0,Urban,Y
+APP10432,35,Male,Yes,3.0,Graduate,Self-Employed,60545.0,610.0,363034.0,19,,Rural,N
+APP10433,53,Female,Yes,3.0,Graduate,Salaried,49640.0,615.0,137985.0,4,8463.0,Urban,Y
+APP10434,54,Female,Yes,2.0,Graduate,Salaried,19044.0,557.0,261272.0,13,6079.0,Rural,N
+APP10435,36,Female,No,4.0,Graduate,Self-Employed,68709.0,698.0,223312.0,1,9761.0,Urban,Y
+APP10436,27,Female,No,1.0,Graduate,Salaried,41110.0,674.0,144619.0,2,12236.0,Semiurban,N
+APP10437,27,Male,No,2.0,Graduate,Salaried,42390.0,647.0,141859.0,4,5351.0,Semiurban,N
+APP10438,51,Female,,3.0,Not Graduate,Self-Employed,32744.0,,280406.0,13,4283.0,Urban,N
+APP10439,41,Male,Yes,3.0,Not Graduate,Salaried,40223.0,586.0,359509.0,14,14324.0,Urban,Y
+APP10440,43,Male,Yes,1.0,Graduate,Salaried,59702.0,764.0,235729.0,10,10859.0,Urban,Y
+APP10441,57,Female,Yes,3.0,Graduate,Salaried,48594.0,630.0,257712.0,19,6618.0,Urban,N
+APP10442,21,Male,Yes,2.0,Graduate,Salaried,57916.0,707.0,312829.0,22,29820.0,,Y
+APP10443,54,Male,No,2.0,Not Graduate,Self-Employed,58515.0,1200.0,143122.0,22,,Semiurban,N
+APP10444,33,Female,No,4.0,Graduate,Salaried,75772.0,788.0,331366.0,17,25200.0,Rural,Y
+APP10445,62,Female,yes,1.0,Graduate,,45830.0,669.0,340128.0,16,14855.0,Rural,Y
+APP10446,63,Female,No,,Not Graduate,Self-Employed,25417.0,702.0,536399.0,15,4456.0, semiurban ,N
+APP10447,43,Male,No,4.0,Graduate,Salaried,71210.0,850.0,208629.0,7,19681.0,Rural,Y
+APP10448,35,Female,Yes,3.0,Graduate,Salaried,46033.0,794.0,199611.0,15,4321.0,RURAL,Y
+APP10449,31,Male,Yes,4.0,Graduate,Salaried,72063.0,657.0,334586.0,0,29592.0,Semiurban,Y
+APP10450,29,Female,Yes,2.0,Graduate,Unemployed,58901.0,636.0,340101.0,29,9474.0,Semiurban,N
+APP10451,65,female,Yes,1.0,Graduate,Self-Employed,49640.0,656.0,191140.0,11,7282.0,Semiurban,N
+APP10452,29,Female,Yes,4.0,Not Graduate,,58278.0,718.0,205652.0,23,12089.0,Rural,Y
+APP10453,41,Female,Yes,3.0,Graduate,,87118.0,672.0,309524.0,29,43662.0,Rural,N
+APP10454,42,Male,Yes,1.0,Graduate,Salaried,89386.0,650.0,158966.0,15,40066.0,Semiurban,N
+APP10455,51,Male,Yes,1.0,Not Graduate,Salaried,53249.0,790.0,204841.0,26,27873.0,Urban,Y
+APP10456,58,Female,No,1.0,Not Graduate,Salaried,54883.0,671.0,259855.0,14,20635.0,Semiurban,Y
+APP10457,46,Female,No,4.0,Graduate,Salaried,71372.0,850.0,359553.0,4,27226.0,,Y
+APP10458,55,Male,Yes,0.0,Not Graduate,Self-Employed,36778.0,687.0,183494.0,0,10666.0,Rural,N
+APP10459,46,Male,Yes,3.0,Graduate,Salaried,57995.0,814.0,47338.0,4,29148.0,Rural,Y
+APP10460,40,Male,Yes,2.0,Graduate,Salaried,51534.0,707.0,39174.0,29,15740.0,Urban,Y
+APP10461,28,Male,Yes,0.0,Graduate,Self-Employed,57650.0,752.0,111465.0,14,13117.0,Urban,Y
+APP10462,30,Female,Yes,3.0,Graduate,Unemployed,36999.0,626.0,105552.0,9,13697.0,Semiurban,Y
+APP10463,40,Male,Yes,3.0,Not Graduate,Salaried,23388.0,616.0,232993.0,13,7556.0,Semiurban,N
+APP10464,23,Male,Yes,3.0,Not Graduate,Unemployed,14686.0,714.0,119223.0,7,1645.0,Semiurban,N
+APP10465,35,Female,No,2.0,Graduate,Salaried,31887.0,,172697.0,26,7856.0,Rural,N
+APP10466,41,,Yes,1.0,Graduate,Self-Employed,43744.0,683.0,164851.0,30,,Semiurban,N
+APP10467,42,Male,,0.0,Not Graduate,Salaried,46723.0,584.0,201544.0,2,22119.0,Semiurban,N
+APP10468,57,Female,Yes,0.0,Graduate,Self-Employed,86870.0,578.0,395475.0,22,20799.0,Rural,
+APP10469,64,Male,Yes,,Graduate,Salaried,71908.0,573.0,322814.0,10,33134.0,Semiurban,N
+APP10470,53, male ,No,3.0,Graduate,Unemployed,34682.0,547.0,251774.0,1,9406.0,urban,N
+APP10471,24,Female,Yes,0.0,Graduate,Unemployed,58259.0,688.0,199287.0,28,24862.0,Urban,Y
+APP10472,39,Female,No,4.0,Graduate,Salaried,44673.0,764.0,202344.0,1,5255.0,Semiurban,Y
+APP10473,53,Male,No,2.0,Not Graduate,Salaried,46881.0,679.0,286052.0,6,24018.0,Semiurban,N
+APP10474,47,Female,Yes,1.0,Graduate,Salaried,55336.0,,314259.0,0,16063.0,Urban,N
+APP10475,41,Female,Yes,4.0,Graduate,Salaried,63145.0,666.0,150162.0,14,11360.0,Urban,Y
+APP10476,40,Male,Yes,,Not Graduate,Self-Employed,45893.0,668.0,254013.0,18,7836.0,Rural,Y
+APP10477,39,Female,Yes,4.0,Graduate,Self-Employed,71149.0,837.0,30000.0,9,12987.0,Urban,Y
+APP10478,47,Female,,1.0,Not Graduate,Salaried,31445.0,571.0,273289.0,2,7338.0,Urban,N
+APP10479,29,Female,Yes,1.0,Graduate,Salaried,52114.0,651.0,333836.0,3,21302.0,Urban,N
+APP10480,44,Male,No,2.0,Graduate,,98758.0,808.0,219192.0,28,51828.0,Urban,Y
+APP10481,30,Female,No,4.0,Graduate,Salaried,56015.0,714.0,449818.0,24,21539.0,Semiurban,Y
+APP10482,51,Male,,1.0,Not Graduate,Self-Employed,77798.0,722.0,153064.0,29,25174.0,Semiurban,Y
+APP10483,59,Male,Yes,4.0,Graduate,Salaried,53647.0,689.0,273918.0,16,14715.0,Semiurban,Y
+APP10484,43,Male,No,1.0,Not Graduate,Salaried,62454.0,,246059.0,16,28985.0,Semiurban,Y
+APP10485,38,Male,No,1.0,Graduate,Salaried,50978.0,738.0,238967.0,24,24206.0,Semiurban,Y
+APP10486,63,Male,Yes,3.0,Graduate,Salaried,48933.0,619.0,237425.0,19,9616.0,Rural,Y
+APP10487,50,Female,Yes,3.0,Not Graduate,Self-Employed,37969.0,746.0,261782.0,13,19999.0,Urban,Y
+APP10488,40,Female,No,1.0,Graduate,Salaried,59745.0,577.0,343275.0,9,14790.0,Rural,Y
+APP10489,22,Male,No,,Not Graduate,Self-Employed,36672.0,705.0,401551.0,15,16504.0,Urban,N
+APP10490,21, male ,No,1.0,Graduate,Self-Employed,63981.0,693.0,249752.0,1,34128.0,Rural,N
+APP10491,30,MALE,Yes,2.0,Graduate,Salaried,71535.0,634.0,339685.0,5,,Semiurban,N
+APP10492,31,Female,Yes,-1.0,Not Graduate,Salaried,58598.0,678.0,172806.0,22,7663.0,Semiurban,Y
+APP10493,53,Female,Yes,,Graduate,Self-Employed,,633.0,334255.0,26,16072.0,Urban,Y
+APP10494,43,Male,Yes,4.0,Graduate,,60171.0,600.0,166181.0,3,,Semiurban,Y
+APP10495,65,Male,No,0.0,Graduate,Salaried,46444.0,653.0,369973.0,3,20648.0,Semiurban,Y
+APP10496,45,,Yes,2.0,Not Graduate,Salaried,68840.0,597.0,493170.0,2,13125.0,Rural,N
+APP10497,61,Male,,3.0,Graduate,Self-Employed,19035.0,704.0,236571.0,24,7568.0,Urban,Y
+APP10498,150,,No,1.0,Graduate,Salaried,45959.0,594.0,30000.0,9,23211.0,Semiurban,Y
+APP10499,37,Male,NO,2.0,Not Graduate,Self-Employed,16165.0,,189712.0,10,2271.0,Rural,Y
+APP10500,53,Female,,0.0,Graduate,Salaried,25089.0,591.0,385506.0,0,6183.0,Rural,Y
+APP10501,41,Female,No,3.0,Not Graduate,Self-Employed,76550.0,638.0,310838.0,30,28596.0,Rural,Y
+APP10502,33,Female,Yes,3.0,Not Graduate,Salaried,68113.0,633.0,277380.0,13,17698.0,Semiurban,Y
+APP10503,42,Male,Yes,4.0,Graduate,Self-Employed,39049.0,779.0,360954.0,24,5366.0,Rural,Y
+APP10504,50,,Yes,4.0,Not Graduate,Salaried,24955.0,705.0,303290.0,21,1610.0,Urban,N
+APP10505,37,Male,No,1.0,Graduate,Salaried,,664.0,383950.0,4,3040.0,Rural,N
+APP10506,52,Male,No,0.0,Graduate,Salaried,42217.0,717.0,351137.0,24,15815.0,Semiurban,Y
+APP10507,65,Female,Yes,1.0,Graduate,Self-Employed,95567.0,522.0,417387.0,17,32205.0, semiurban ,N
+APP10508,39,Female,Yes,,Graduate,,59828.0,677.0,289468.0,18,7665.0,Urban,Y
+APP10509,34,Male, Yes ,2.0,Graduate,Salaried,41928.0,830.0,349579.0,6,11545.0,Semiurban,N
+APP10510,39,Female,Yes,0.0,Graduate,Self-Employed,60371.0,690.0,216216.0,26,,Urban,Y
+APP10511,58,Female,No,4.0,Graduate,Salaried,,685.0,183839.0,28,4472.0,Rural,Y
+APP10512,29,Male,Yes,3.0,Graduate,Salaried,46648.0,721.0,437744.0,12,19342.0,Urban,N
+APP10513,64,Female,No,1.0,Graduate,Self-Employed,53791.0,747.0,273783.0,2,11018.0,Semiurban,Y
+APP10514,39,Female,Yes,4.0,Not Graduate,Self-Employed,50450.0,530.0,338537.0,26,16148.0,Urban,N
+APP10515,58,Female,Yes,3.0,Graduate,Self-Employed,66235.0,554.0,,27,33887.0,Semiurban,Y
+APP10516,56,Female,Yes,2.0,Graduate,Salaried,58204.0,696.0,185483.0,15,18604.0,Semiurban,Y
+APP10517,56,Male,No,0.0,Graduate,Salaried,64030.0,626.0,251208.0,17,22955.0,Urban,Y
+APP10518,61,Female,Yes,1.0,Graduate,Self-Employed,39609.0,778.0,407959.0,6,3431.0,Rural,Y
+APP10519,29,Female,Yes,2.0,Graduate,Salaried,68161.0,656.0,311076.0,2,9479.0,Rural,N
+APP10520,47,Male,Yes,3.0,Graduate,Self-Employed,81321.0,535.0,61738.0,29,8171.0,Semiurban,Y
+APP10521,25,Female,No,1.0,Graduate,Salaried,34537.0,585.0,226323.0,14,14934.0,Urban,N
+APP10522,34,Female,No,3.0,Not Graduate,Unemployed,36021.0,474.0,446052.0,8,16856.0,Rural,N
+APP10523,22,Male,No,1.0,Graduate,Self-Employed,76044.0,662.0,226482.0,21,10892.0,Rural,Y
+APP10524,51,Male,Yes,1.0,Graduate,Salaried,48556.0,666.0,51947.0,0,7751.0,Semiurban,
+APP10525,48,Female,No,2.0,Not Graduate,Salaried,77269.0,648.0,458235.0,2,16350.0,Semiurban,N
+APP10526,54,Female,Yes,0.0,Graduate,Salaried,44034.0,761.0,325063.0,7,15215.0,Urban,Y
+APP10527,28,Male,No,2.0,Graduate, self-employed ,78191.0,770.0,242299.0,13,28219.0,Semiurban,Y
+APP10528,35,female,Yes,1.0,Graduate,Self-Employed,54367.0,667.0,209144.0,11,21387.0,Urban,Y
+APP10529,51,Female,,1.0,Graduate,Salaried,56648.0,520.0,369059.0,5,28471.0,Semiurban,N
+APP10530,58,Male,No,3.0,Graduate,Salaried,80165.0,726.0,190382.0,10,15834.0,Rural,Y
+APP10531,60,Male,No,1.0,Graduate,Salaried,45488.0,722.0,376308.0,10,17257.0,Semiurban,Y
+APP10532,24,Male,Yes,,Graduate,Self-Employed,35060.0,703.0,309641.0,16,,Semiurban,N
+APP10533,39,Male,Yes,3.0,Not Graduate,Salaried,43926.0,754.0,276915.0,17,8913.0,Rural,N
+APP10534,21,Female,No,3.0,Graduate,Salaried,60142.0,593.0,266007.0,27,30294.0,Rural,N
+APP10535,57,Male,No,1.0,Graduate,Unemployed,23816.0,831.0,230754.0,25,2328.0,Urban,N
+APP10536,26,Female,No,4.0,Graduate,Salaried,63474.0,608.0,,9,25770.0,Urban,Y
+APP10537,57,Female,Yes,1.0,Not Graduate,Salaried,42302.0,736.0,154812.0,27,17510.0,Urban,Y
+APP10538,28,Female,Yes,1.0,Graduate,salaried,72661.0,553.0,71588.0,16,36887.0,,Y
+APP10539,21,Female,No,4.0,Graduate,Salaried,12000.0,610.0,317588.0,5,3711.0,Semiurban,N
+APP10540,60,Female,No,1.0,Graduate,Unemployed,37842.0,794.0,319436.0,10,7978.0,Rural,Y
+APP10541,40,,No,3.0,Not Graduate,,21644.0,660.0,302827.0,22,10040.0,Semiurban,N
+APP10542,40,Female,No,0.0,Graduate,Self-Employed,37128.0,743.0,294850.0,25,16166.0,RURAL,Y
+APP10543,50,Male,Yes,3.0,Graduate,salaried,56458.0,698.0,214741.0,11,16946.0,Rural,N
+APP10544,33,Female,Yes,4.0,Graduate,Salaried,48774.0,672.0,336623.0,4,21164.0,Urban,N
+APP10545,52,Male,No,,Graduate,Salaried,47439.0,782.0,244989.0,5,8726.0,Rural,Y
+APP10546,40,Male,Yes,2.0,Graduate,Salaried,49135.0,662.0,196418.0,3,16939.0,Rural,Y
+APP10547,33,Male,No,4.0,Graduate,Salaried,55661.0,546.0,215692.0,21,26862.0,Urban,N
+APP10548,38,Female,No,1.0,Graduate,Salaried,33846.0,620.0,472270.0,15,7074.0,Semiurban,Y
+APP10549,21,Female,No,1.0,Not Graduate,,64723.0,721.0,,13,18885.0,Rural,Y
+APP10550,34,Male,Yes,0.0,Not Graduate,Salaried,63928.0,710.0,-10000.0,20,33596.0,Rural,Y
+APP10551,47,Female,No,3.0,Graduate,Self-Employed,58931.0,562.0,65298.0,25,26466.0,Semiurban,Y
+APP10552,27,Male,Yes,3.0,Graduate,Unemployed,62018.0,,238094.0,24,30607.0,Semiurban,N
+APP10553,26,Male,Yes,3.0,Graduate,Self-Employed,57336.0,636.0,202301.0,4,13911.0,Urban,Y
+APP10554,50,Male,Yes,3.0,Graduate,Self employed,88631.0,653.0,30000.0,18,48592.0,Semiurban,Y
+APP10555,40,Female,Yes,0.0,Graduate,Self-Employed,50432.0,577.0,292794.0,27,6369.0,RURAL,N
+APP10556,27,Male,No,3.0,Graduate,Salaried,46473.0,633.0,208196.0,23,14378.0,Semiurban,Y
+APP10557,54,Male,No,3.0,Not Graduate,Salaried,38437.0,625.0,30000.0,10,11133.0,Urban,Y
+APP10558,55,Female,Yes,1.0,Graduate,Unemployed,33419.0,738.0,342352.0,12,15012.0,Rural,Y
+APP10559,22,Male,No,2.0,Not Graduate,Self-Employed,29600.0,741.0,407851.0,27,14928.0,Semiurban,Y
+APP10560,30,Female,Yes,4.0,Graduate,Self-Employed,36002.0,669.0,413914.0,1,14961.0,Urban,N
+APP10561,37,Female,No,2.0,Graduate,Unemployed,50728.0,651.0,289485.0,16,18435.0,Semiurban,N
+APP10562,53,Male,No,3.0,Graduate,Salaried,58017.0,690.0,255066.0,3,15300.0,Semiurban,N
+APP10563,24,Female,Yes,2.0,Graduate,salaried,52921.0,619.0,396097.0,27,16150.0,Urban,N
+APP10564,57,Female,Yes,3.0,Graduate,Self-Employed,38220.0,594.0,435062.0,1,11644.0,Semiurban,N
+APP10565,35,Male,Yes,3.0,Graduate,Salaried,68203.0,609.0,374693.0,0,4105.0,Rural,N
+APP10566,26,Male,Yes,3.0,Graduate,Salaried,65309.0,632.0,146431.0,10,19692.0,Rural,N
+APP10567,59,Male,No,3.0,Graduate,Self-Employed,49126.0,,272148.0,6,23482.0,Urban,N
+APP10568,24,Male,Yes,4.0,Graduate,Salaried,40248.0,692.0,298347.0,15,16286.0,Semiurban,Y
+APP10569,26,Male,Yes,1.0,Graduate,,61872.0,735.0,50942.0,9,27710.0,Semiurban,Y
+APP10570,63,Male,Yes,4.0,Graduate,Self-Employed,55384.0,561.0,301630.0,11,13583.0,Rural,N
+APP10571,44,Female,No,3.0,Not Graduate,Salaried,25934.0,682.0,,17,8156.0,Rural,N
+APP10572,41,Male,,2.0,Graduate,Self-Employed,50776.0,664.0,320393.0,17,3389.0,Semiurban,Y
+APP10573,51,Male,No,1.0,Graduate,Salaried,,706.0,412075.0,28,13697.0,Urban,Y
+APP10574,49,Male,No,2.0,Graduate,Self-Employed,35805.0,679.0,270121.0,14,10283.0,Semiurban,N
+APP10575,48,Female,Yes,3.0,Graduate,Salaried,55417.0,571.0,241946.0,17,9842.0,Urban,Y
+APP10576,22,Male,Yes,1.0,Graduate,Salaried,25813.0,585.0,291940.0,21,1694.0,Rural,Y
+APP10577,45,Male,,1.0,Graduate,Salaried,76051.0,682.0,,5,30056.0,Rural,Y
+APP10578,33,Male,Yes,4.0,Graduate,Salaried,74463.0,,143985.0,20,19922.0,Rural,Y
+APP10579,57,Male,No,2.0,Graduate,Salaried,47455.0,514.0,,26,12236.0,Semiurban,N
+APP10580,43,Male,No,3.0,Graduate,Self-Employed,58542.0,706.0,400958.0,9,10244.0,Rural,N
+APP10581,26,Female,Yes,0.0,Not Graduate,Self-Employed,12000.0,769.0,140978.0,5,3827.0,Semiurban,Y
+APP10582,60,Female,Yes,0.0,Not Graduate,,31186.0,669.0,356480.0,10,8389.0,Semiurban,N
+APP10583,33,Male,Yes,4.0,Graduate,Self-Employed,46712.0,721.0,240434.0,8,13406.0,Rural,Y
+APP10584,33,Male,Yes,0.0,Graduate,Self-Employed,32702.0,627.0,287379.0,18,11133.0,Urban,N
+APP10585,63,Male,No,3.0,Graduate,Self-Employed,64859.0,671.0,300624.0,26,3448.0,Rural,Y
+APP10586,55,Male,No,4.0,Graduate,Salaried,87951.0,558.0,359379.0,18,44314.0,Rural,N
+APP10587,59,Male,No,2.0,Graduate,Salaried,30821.0,504.0,259099.0,3,,Semiurban,N
+APP10588,50,Female, Yes ,4.0,Graduate,Unemployed,36926.0,751.0,405118.0,9,10172.0,Urban,Y
+APP10589,61,Male,yes,2.0,Graduate,Salaried,56238.0,606.0,284035.0,21,8643.0,Rural,N
+APP10590,26,Male,Yes,4.0,Graduate,Salaried,81000.0,646.0,318660.0,10,25263.0,Urban,N
+APP10591,47,Male,No,,Graduate,salaried,29997.0,576.0,158341.0,18,5703.0,Rural,N
+APP10592,34,Female,,2.0,Not Graduate,Salaried,56483.0,574.0,487452.0,21,27112.0,Rural,N
+APP10593,38,MALE,No,1.0,Not Graduate,Self-Employed,84783.0,667.0,301681.0,10,21041.0,Semiurban,
+APP10594,31,Male,Yes,3.0,Graduate,,22268.0,625.0,328430.0,20,8225.0,Semiurban,Y
+APP10595,30,Male,Yes,0.0,Graduate,Self-Employed,28941.0,708.0,73100.0,12,5048.0,Urban,Y
+APP10596,40,Female,No,4.0,Graduate,Unemployed,44375.0,714.0,159503.0,4,,Semiurban,Y
+APP10597,62,Female,Yes,0.0,Graduate,Unemployed,42629.0,704.0,386167.0,11,10746.0,Urban,Y
+APP10598,49,Female,No,,Graduate,Unemployed,66627.0,698.0,281558.0,13,21204.0,Rural,Y
+APP10599,36,Female,Yes,2.0,Not Graduate, self-employed ,56350.0,798.0,39484.0,0,15765.0,Semiurban,Y
+APP10600,40,Female,No,0.0,Graduate,Salaried,20051.0,600.0,364212.0,27,10647.0,Urban,Y
+APP10601,44,Male,Yes,2.0,Graduate,Unemployed,61277.0,676.0,190184.0,16,24720.0,Rural,Y
+APP10602,32,Female,No,4.0,Not Graduate,Unemployed,41604.0,765.0,405245.0,1,22792.0,Urban,Y
+APP10603,44,Male,Yes,4.0,Graduate,Salaried,74940.0,775.0,240338.0,26,14803.0,Semiurban,Y
+APP10604,52,Male,Yes,0.0,Graduate,Salaried,40703.0,573.0,272518.0,26,18094.0,Urban,N
+APP10605,31,,Yes,2.0,Not Graduate,Salaried,40541.0,657.0,379685.0,0,13288.0,Urban,Y
+APP10606,47,Male,Yes,2.0,Not Graduate,Salaried,61740.0,782.0,151276.0,5,21972.0,Urban,Y
+APP10607,52,,No,0.0,Graduate,Self-Employed,65733.0,718.0,140787.0,11,35688.0,RURAL,Y
+APP10608,44,Male,No,3.0,Not Graduate,Salaried,60066.0,695.0,228385.0,15,22644.0,Rural,Y
+APP10609,34,Male,No,2.0,Graduate,Salaried,21659.0,664.0,340989.0,22,10817.0,Rural,N
+APP10610,45,Female,No,3.0,Graduate,Salaried,61685.0,651.0,103604.0,13,,Rural,
+APP10611,56,female,No,1.0,Graduate,Salaried,33382.0,702.0,66516.0,18,3795.0,Rural,Y
+APP10612,30,Male,Yes,1.0,Not Graduate,Unemployed,56235.0,661.0,340609.0,0,22478.0,Semiurban,Y
+APP10613,46,MALE,No,3.0,Not Graduate,,26373.0,677.0,183672.0,20,7705.0,Semiurban,Y
+APP10614,51,Male,Yes,3.0,Graduate,Salaried,60034.0,686.0,206855.0,28,30581.0,Urban,Y
+APP10615,35,Female,No,0.0,Graduate,Salaried,37481.0,629.0,45751.0,16,16995.0,Rural,N
+APP10616,38,Female,Yes,1.0,Not Graduate,Self-Employed,28913.0,,175312.0,14,2951.0,Semiurban,Y
+APP10617,60,Female,No,2.0,Graduate,Self-Employed,,850.0,249168.0,9,7585.0,Semiurban,Y
+APP10618,37,Male,Yes,4.0,Graduate,Salaried,56350.0,547.0,352342.0,29,4779.0,Urban,N
+APP10619,47,Female,Yes,,Not Graduate,Salaried,40948.0,704.0,165165.0,1,12146.0,Semiurban,Y
+APP10620,27,Male,Yes,1.0,Graduate,Salaried,78121.0,623.0,432311.0,8,7061.0,Rural,Y
+APP10621,62,Female,Yes,4.0,Graduate,Salaried,44068.0,723.0,174699.0,4,18149.0,Semiurban,Y
+APP10622,47,Female,Yes,3.0,Graduate,Self-Employed,52578.0,683.0,,26,17150.0,Semiurban,Y
+APP10623,55,Male,Yes,4.0,Graduate,Salaried,56840.0,737.0,419109.0,14,26598.0,Rural,Y
+APP10624,48,Male,Yes,3.0,Not Graduate,Salaried,40846.0,768.0,,28,,Urban,Y
+APP10625,36,Male,Yes,4.0,Graduate,Salaried,60480.0,694.0,189277.0,20,18723.0,Rural,Y
+APP10626,36,Female,Yes,0.0,Graduate,Salaried,42398.0,765.0,232935.0,17,4610.0,Rural,Y
+APP10627,52,Female,No,1.0,Graduate,Salaried,44591.0,504.0,398838.0,16,21952.0,Semiurban,N
+APP10628,59,Female,Yes,1.0,Graduate,Salaried,76528.0,799.0,411282.0,6,10523.0,Rural,Y
+APP10629,26,Female,yes,0.0,Graduate,Salaried,33269.0,708.0,160153.0,17,3366.0,Urban,N
+APP10630,59,Female,Yes,3.0,Graduate,Salaried,12000.0,761.0,245332.0,21,1830.0,Urban,Y
+APP10631,58,Female,Yes,3.0,Graduate,Salaried,80997.0,589.0,259917.0,29,36701.0,Urban,Y
+APP10632,25,Male,Yes,0.0,Graduate,Unemployed,97888.0,618.0,141514.0,17,10073.0,Semiurban,Y
+APP10633,25,Female,No,0.0,Graduate,Salaried,44705.0,691.0,243875.0,29,15969.0,Rural,Y
+APP10634,52,Male,Yes,0.0,Graduate,Salaried,17137.0,679.0,250586.0,29,7251.0,Semiurban,Y
+APP10635,58,Female,Yes,2.0,Graduate,Salaried,46411.0,701.0,375423.0,16,19750.0,Rural,N
+APP10636,38,MALE,Yes,2.0,Graduate,,46848.0,761.0,382817.0,13,6794.0,Urban,Y
+APP10637,49,Male,Yes,1.0,Graduate,Unemployed,9999999.0,548.0,213787.0,4,3926.0,Rural,N
+APP10638,65,,Yes,4.0,Graduate,Self-Employed,31959.0,753.0,226465.0,8,8770.0,Urban,Y
+APP10639,35,Male,No,1.0,Graduate,Salaried,62432.0,681.0,323072.0,27,9442.0,Semiurban,N
+APP10640,31,Female,Yes,2.0,Graduate,Self-Employed,61441.0,665.0,185629.0,4,24554.0,Rural,Y
+APP10641,65,,No,2.0,Graduate,Salaried,25101.0,570.0,314750.0,12,5732.0,Rural,N
+APP10642,33,Male,Yes,1.0,Not Graduate,Self-Employed,64586.0,718.0,,21,17740.0,Rural,Y
+APP10643,42,Female,Yes,4.0,Graduate,Self-Employed,88948.0,499.0,143366.0,7,9495.0,Semiurban,N
+APP10644,40,Male,Yes,4.0,Graduate,Salaried,55095.0,729.0,144748.0,30,18389.0,Semiurban,Y
+APP10645,44,Female,NO,0.0,Graduate,Salaried,45928.0,568.0,409176.0,20,6557.0,Semiurban,N
+APP10646,33,Male,Yes,2.0,Graduate,Salaried,49444.0,684.0,232794.0,0,19258.0,Semiurban,Y
+APP10647,51,Male,No,0.0,Graduate,Salaried,63075.0,671.0,430439.0,7,5398.0,Rural,N
+APP10648,52,FEMALE,No,2.0,Graduate,Self-Employed,20848.0,768.0,193500.0,22,11215.0,Semiurban,Y
+APP10649,30,Male,Yes,3.0,Graduate,Salaried,54959.0,667.0,282033.0,26,21558.0,Semiurban,Y
+APP10650,42,female,Yes,2.0,Not Graduate,Self-Employed,,628.0,513194.0,28,6335.0,Semiurban,N
+APP10651,23,Female,No,1.0,Graduate,Unemployed,85261.0,642.0,,26,4864.0,Urban,
+APP10652,30,Female,Yes,1.0,Not Graduate,Salaried,48865.0,775.0,41240.0,2,10615.0,Urban,Y
+APP10653,65,Female,Yes,,Not Graduate,,82022.0,720.0,391525.0,22,,Semiurban,Y
+APP10654,43,Male,No,1.0,Graduate,Salaried,32133.0,651.0,159051.0,3,5116.0,Semiurban,Y
+APP10655,49,Female,Yes,1.0,Not Graduate,Self-Employed,62571.0,662.0,247722.0,2,30433.0,Semiurban,Y
+APP10656,60,Female,Yes,3.0,Not Graduate,Salaried,57749.0,562.0,185549.0,21,20305.0,Rural,N
+APP10657,53,Female,Yes,0.0,Graduate,Salaried,36357.0,709.0,,14,5026.0,Rural,Y
+APP10658,56,Female,Yes,0.0,Graduate,Salaried,55193.0,548.0,145441.0,20,18122.0,Rural,N
+APP10659,53,Male,Yes,2.0,Graduate,Unemployed,73825.0,736.0,230207.0,26,13133.0,Semiurban,Y
+APP10660,43,Male,No,3.0,Graduate,Salaried,46172.0,690.0,299480.0,2,24845.0,Rural,N
+APP10661,49,,Yes,1.0,Graduate,Salaried,21545.0,850.0,139086.0,16,1430.0,Rural,Y
+APP10662,33,Female,Yes,1.0,Graduate,Unemployed,51684.0,597.0,172991.0,25,21509.0,Urban,N
+APP10663,61,Female,Yes,3.0,Graduate,Salaried,35756.0,672.0,211788.0,13,15607.0,Semiurban,Y
+APP10664,29,Female,No,1.0,Not Graduate,Salaried,45838.0,815.0,92830.0,16,3831.0, semiurban ,Y
+APP10665,60,Female, Yes ,3.0,Graduate,Salaried,50531.0,769.0,203518.0,15,6869.0,Rural,Y
+APP10666,60,Male,No,0.0,Graduate,Salaried,21298.0,628.0,263068.0,28,5157.0,Semiurban,N
+APP10667,27,Male,Yes,0.0,Graduate,Salaried,22918.0,697.0,206050.0,1,11094.0,Urban,N
+APP10668,52,Male,,2.0,Not Graduate,Self-Employed,60677.0,680.0,220149.0,27,19326.0,Urban,N
+APP10669,65,Female,Yes,1.0,Graduate,,42591.0,701.0,247811.0,25,16085.0,Urban,Y
+APP10670,46,Female,yes,3.0,Graduate,Salaried,12000.0,628.0,177868.0,25,5298.0,Urban,N
+APP10671,36,Male,Yes,2.0,Graduate,Salaried,66127.0,673.0,326017.0,12,,Urban,Y
+APP10672,60,Female,No,1.0,Graduate,Salaried,56903.0,560.0,407958.0,15,16396.0,Rural,N
+APP10673,44,Female,No,0.0,Not Graduate,Self-Employed,39150.0,690.0,198918.0,11,11917.0,Semiurban,N
+APP10674,26,Female,No,0.0,Graduate,Self-Employed,28297.0,714.0,303372.0,7,11574.0,,Y
+APP10675,32,Female,NO,3.0,Graduate,Self-Employed,67045.0,663.0,223642.0,27,12180.0,Rural,Y
+APP10676,51,Female,Yes,1.0,Graduate,Self-Employed,58288.0,559.0,290204.0,15,27818.0,Semiurban,Y
+APP10677,41,Female,No,2.0,Not Graduate,Self-Employed,94887.0,754.0,422236.0,22,,Semiurban,N
+APP10678,30,Male,Yes,4.0,Not Graduate,Self-Employed,59563.0,707.0,305953.0,3,8809.0,Urban,Y
+APP10679,56,Male,No,4.0,Graduate,Salaried,58979.0,626.0,54924.0,24,26546.0,Rural,Y
+APP10680,26,Female,No,,Not Graduate,Unemployed,48995.0,659.0,299940.0,20,10785.0,Semiurban,N
+APP10681,30,,Yes,0.0,Graduate,Self-Employed,66702.0,567.0,385615.0,30,,Rural,N
+APP10682,41,Female,No,3.0,Not Graduate,Salaried,63252.0,603.0,225624.0,4,9069.0,Urban,N
+APP10683,22,Female,No,3.0,Not Graduate,Salaried,74531.0,640.0,359520.0,16,23505.0,Urban,Y
+APP10684,38,Female,Yes,1.0,Graduate,Salaried,42616.0,772.0,174087.0,15,20161.0,Urban,N
+APP10685,61,Male,No,2.0,Graduate,Salaried,44163.0,632.0,86591.0,16,,Rural,N
+APP10686,63,Female,Yes,0.0,Graduate,Self-Employed,43376.0,728.0,265529.0,1,2830.0,Semiurban,Y
+APP10687,60,Male,Yes,3.0,Graduate,Salaried,66234.0,640.0,56788.0,14,18717.0,Urban,Y
+APP10688,35,Female,Yes,3.0,Graduate,Salaried,78971.0,699.0,223625.0,9,41704.0,Urban,Y
+APP10689,23,Female,Yes,1.0,Graduate,Salaried,43741.0,669.0,391553.0,19,8289.0,Semiurban,Y
+APP10690,57,Female,Yes,2.0,Graduate,Self-Employed,44354.0,745.0,39926.0,7,23489.0,Rural,N
+APP10691,37,Female,No,,Graduate,salaried,57653.0,640.0,109255.0,13,28471.0,Rural,Y
+APP10692,54,Male, Yes ,0.0,Graduate,,47576.0,562.0,136476.0,19,9114.0,Semiurban,N
+APP10693,26,Male,Yes,0.0,Graduate,Salaried,69137.0,576.0,243035.0,1,,Rural,Y
+APP10694,51,Female,,4.0,Graduate,Salaried,12000.0,640.0,209771.0,24,4715.0,Urban,Y
+APP10695,47,Male,Yes,2.0,Graduate,Salaried,37119.0,586.0,403905.0,22,11355.0,Rural,Y
+APP10696,62,Male,No,0.0,Not Graduate,Salaried,37917.0,711.0,354978.0,1,9914.0,Urban,Y
+APP10697,25,Female,Yes,0.0,Not Graduate,UNEMPLOYED,12000.0,645.0,304480.0,2,5493.0,Semiurban,Y
+APP10698,39,Female,No,,Graduate,Self-Employed,34655.0,850.0,,26,15475.0,Rural,Y
+APP10699,65,Female,No,4.0,Graduate,Salaried,35527.0,550.0,293255.0,8,15222.0,Rural,N
+APP10700,38,Female, Yes ,1.0,Graduate,Salaried,48380.0,695.0,155182.0,26,26567.0,Urban,Y
+APP10701,50,Male,Yes,4.0,Not Graduate,Self-Employed,72033.0,595.0,344293.0,15,20836.0,Semiurban,N
+APP10702,28,Female,Yes,2.0,Graduate,Self-Employed,47589.0,643.0,127675.0,10,21580.0,Urban,Y
+APP10703,53,MALE,No,3.0,Not Graduate,Salaried,33445.0,691.0,341891.0,8,16095.0,Urban,N
+APP10704,33,Male,No,3.0,Graduate,Self-Employed,50975.0,506.0,380476.0,20,7942.0,Semiurban,N
+APP10705,46,Male,Yes,,Graduate,Self employed,70885.0,698.0,273195.0,3,5035.0,Semiurban,Y
+APP10706,60,Female,Yes,0.0,Graduate,Salaried,34433.0,823.0,230617.0,12,8690.0,Urban,Y
+APP10707,50,Female,No,4.0,Not Graduate,,35610.0,646.0,294034.0,10,17035.0,,Y
+APP10708,42,Male,Yes,4.0,Not Graduate,Self-Employed,62054.0,699.0,30000.0,4,12073.0,Semiurban,Y
+APP10709,29,Male,No,0.0,Graduate,Self-Employed,48012.0,757.0,283248.0,10,19205.0,Semiurban,Y
+APP10710,36,Male,No,3.0,Graduate,Salaried,63655.0,668.0,237531.0,16,3417.0,Semiurban,N
+APP10711,59,Male,Yes,4.0,Graduate,Salaried,51754.0,636.0,244431.0,21,11783.0,Semiurban,Y
+APP10712,30,Male,Yes,4.0,Not Graduate,Self-Employed,64630.0,509.0,327719.0,2,23122.0,Urban,N
+APP10713,50,Female,Yes,1.0,Graduate,Salaried,33369.0,728.0,241775.0,27,,Semiurban,Y
+APP10714,42,Female,Yes,4.0,Not Graduate,Salaried,51782.0,672.0,124577.0,27,25803.0,Rural,N
+APP10715,35,Male,No,3.0,Graduate,Self-Employed,48208.0,604.0,234446.0,21,6177.0,Semiurban,N
+APP10716,53,Male,No,4.0,Graduate,Salaried,30114.0,689.0,257431.0,28,15204.0,Semiurban,
+APP10717,37,Male,No,0.0,Graduate,Salaried,23857.0,636.0,,13,3774.0,Rural,Y
+APP10718,33,Female,Yes,3.0,Graduate,Salaried,64343.0,640.0,267811.0,25,35205.0,Semiurban,Y
+APP10719,44,Female,Yes,0.0,Not Graduate,Unemployed,45683.0,,364331.0,22,16098.0,Urban,N
+APP10720,55,Male,No,1.0,Not Graduate,Salaried,33599.0,580.0,130536.0,17,3097.0,Urban,Y
+APP10721,59,Male,Yes,0.0,Not Graduate,Salaried,50269.0,759.0,269327.0,5,4154.0,Rural,N
+APP10722,49,Female,Yes,2.0,Graduate,Salaried,72304.0,575.0,391892.0,17,6324.0,Semiurban,Y
+APP10723,50,Female,Yes,4.0,Not Graduate,Salaried,12000.0,630.0,59193.0,27,4139.0,Semiurban,N
+APP10724,56,Female,No,3.0,Graduate,Salaried,25061.0,824.0,269761.0,30,11397.0,Urban,Y
+APP10725,33,Male,No,1.0,Graduate,Salaried,35388.0,765.0,185608.0,13,8899.0,Urban,Y
+APP10726,32,,Yes,2.0,Graduate,Salaried,78301.0,687.0,209222.0,7,21331.0,Semiurban,N
+APP10727,42,Female, Yes ,1.0,Graduate,Salaried,57087.0,609.0,,23,19675.0,Rural,N
+APP10728,49,Female,Yes,3.0,Graduate,Salaried,65812.0,640.0,231349.0,2,20831.0,,Y
+APP10729,50,Male,Yes,1.0,Graduate,Salaried,31477.0,685.0,452538.0,4,12403.0,Semiurban,Y
+APP10730,27,Female,Yes,0.0,Graduate,Salaried,31848.0,683.0,110913.0,17,9105.0,urban,Y
+APP10731,56,Male,No,2.0,Graduate,Salaried,60061.0,673.0,121343.0,30,24441.0,Urban,Y
+APP10732,37,Female,Yes,4.0,Graduate,Self-Employed,53049.0,678.0,106787.0,10,29106.0,Urban,Y
+APP10733,60,Female,Yes,2.0,Graduate,Self-Employed,61877.0,664.0,440016.0,13,13932.0,Urban,N
+APP10734,53,Female,Yes,1.0,Not Graduate,Salaried,48622.0,572.0,199143.0,9,2728.0,Rural,Y
+APP10735,65,Female,No,0.0,Graduate,Self-Employed,57007.0,641.0,247180.0,13,6431.0,Semiurban,Y
+APP10736,49,Male,No,4.0,Graduate,Self-Employed,54846.0,749.0,205694.0,0,17921.0,Rural,Y
+APP10737,44,Female,Yes,3.0,Not Graduate,Salaried,66000.0,577.0,146113.0,18,14661.0,,N
+APP10738,29,Male,yes,0.0,Not Graduate,Salaried,66526.0,666.0,224133.0,18,34593.0,Semiurban,Y
+APP10739,38,Male,Yes,0.0,Not Graduate,Self-Employed,22842.0,619.0,520407.0,9,8308.0,Urban,N
+APP10740,59,Female,Yes,0.0,Not Graduate,,12000.0,688.0,403128.0,8,3722.0,Urban,N
+APP10741,38,Female,Yes,1.0,Not Graduate,Salaried,70031.0,651.0,156177.0,23,31445.0,Semiurban,N
+APP10742,23,Male,No,,Graduate,Self-Employed,73379.0,,321233.0,5,13156.0,Semiurban,N
+APP10743,32,Female,Yes,0.0,Not Graduate,,33629.0,718.0,,1,,Urban,Y
+APP10744,47,Female,Yes,4.0,Not Graduate,Unemployed,18523.0,582.0,54600.0,1,955.0,Rural,Y
+APP10745,49,Male,,0.0,Graduate,Salaried,53783.0,730.0,362146.0,27,,Urban,Y
+APP10746,65,Female,Yes,3.0,Not Graduate,Salaried,68755.0,622.0,377610.0,11,35572.0,Semiurban,N
+APP10747,63,Female,No,1.0,Not Graduate,,84357.0,637.0,365066.0,3,37449.0,Rural,Y
+APP10748,44,Male,No,4.0,Not Graduate,Salaried,61293.0,704.0,198315.0,27,29226.0,Semiurban,Y
+APP10749,45,Female,Yes,2.0,Not Graduate,Self-Employed,45309.0,643.0,231655.0,4,11258.0,,N
+APP10750,57,Female,No,1.0,Graduate,Self-Employed,35924.0,747.0,332474.0,10,16601.0,Urban,Y
+APP10751,23,Female,Yes,1.0,Graduate,Unemployed,52206.0,622.0,293065.0,0,16989.0,Rural,N
+APP10752,47,Female,Yes,4.0,Graduate,Salaried,46613.0,634.0,206700.0,21,16747.0,Rural,N
+APP10753,42,Female,Yes,2.0,Not Graduate,Salaried,33729.0,631.0,71902.0,21,2680.0,Rural,Y
+APP10754,56,Female,No,1.0,Not Graduate,Salaried,88878.0,638.0,262526.0,23,13401.0,Urban,Y
+APP10755,57,Female,Yes,3.0,Not Graduate,Salaried,84133.0,762.0,368691.0,8,27384.0,Urban,Y
+APP10756,50,,No,2.0,Not Graduate,Unemployed,72449.0,727.0,118265.0,10,5752.0,,Y
+APP10757,50,Female,,3.0,Not Graduate,Salaried,35425.0,808.0,320264.0,29,14904.0,Rural,Y
+APP10758,52,Female,No,2.0,Graduate,Salaried,67390.0,850.0,286470.0,25,31675.0,Urban,Y
+APP10759,47,Female,Yes,0.0,Not Graduate,,63513.0,603.0,332516.0,1,32403.0,Semiurban,N
+APP10760,31,Female,No,0.0,Graduate,Self-Employed,59966.0,685.0,345917.0,21,6050.0,Semiurban,Y
+APP10761,33,Female,No,0.0,Graduate,Salaried,74494.0,592.0,173609.0,25,38726.0,Rural,N
+APP10762,54,Female,Yes,2.0,Graduate, self-employed ,63437.0,622.0,72134.0,17,,Rural,Y
+APP10763,48,,No,2.0,Graduate,Self-Employed,,633.0,191313.0,19,18749.0,Urban,Y
+APP10764,31,Male,Yes,3.0,Graduate,Self-Employed,63464.0,601.0,347804.0,0,29836.0,Rural,Y
+APP10765,60,Female,Yes,4.0,Graduate,Salaried,58134.0,601.0,190380.0,0,4950.0,Urban,N
+APP10766,65,,Yes,0.0,Graduate,Salaried,19895.0,669.0,173655.0,1,1176.0,Urban,Y
+APP10767,49,Male,No,4.0,Not Graduate,Salaried,53505.0,589.0,49651.0,4,3343.0,Urban,Y
+APP10768,31, male ,No,4.0,Graduate,Self-Employed,41989.0,,442791.0,30,12833.0,urban,Y
+APP10769,63,Male,Yes,,Graduate, self-employed ,28963.0,611.0,340829.0,19,13201.0,Semiurban,Y
+APP10770,31,Male,,2.0,Graduate,Salaried,82273.0,850.0,334689.0,24,9356.0,Rural,Y
+APP10771,40,Male,Yes,0.0,Graduate,Salaried,83122.0,646.0,356450.0,9,9335.0,,N
+APP10772,59,Male,Yes,0.0,Graduate,Salaried,76466.0,685.0,313438.0,29,25561.0,Semiurban,N
+APP10773,44,Female,Yes,0.0,Graduate,Self-Employed,,583.0,223124.0,6,9460.0,Semiurban,N
+APP10774,31,Female,Yes,3.0,Not Graduate,Salaried,76311.0,808.0,231986.0,27,31677.0,Urban,Y
+APP10775,24,Male,Yes,2.0,Graduate,Salaried,,764.0,202968.0,0,27404.0,Rural,Y
+APP10776,37,Male,Yes,0.0,Not Graduate,Self-Employed,55650.0,702.0,539821.0,0,,Semiurban,Y
+APP10777,51,Male,Yes,0.0,Graduate,Salaried,32318.0,579.0,311150.0,2,15790.0,Rural,N
+APP10778,53,Female,Yes,0.0,Not Graduate,Salaried,59146.0,696.0,,24,,Semiurban,
+APP10779,31,Male,No,3.0,Not Graduate,Salaried,53087.0,,301205.0,7,24747.0,Rural,Y
+APP10780,28,Male,Yes,3.0,Graduate,Salaried,28552.0,790.0,138804.0,13,4039.0,Rural,Y
+APP10781,52,Male,No,,Graduate,Self-Employed,51078.0,741.0,415496.0,14,4299.0,Rural,N
+APP10782,28,Male,Yes,0.0,Graduate,Salaried,50565.0,,177282.0,24,19112.0,Semiurban,Y
+APP10783,23,Female,Yes,0.0,Graduate,Salaried,84356.0,497.0,305119.0,10,6409.0,Urban,N
+APP10784,42,Female,Yes,0.0,Graduate,Salaried,68096.0,606.0,367258.0,0,33792.0,Urban,N
+APP10785,46,Male,No,3.0,Graduate,Salaried,52206.0,732.0,292325.0,11,20662.0,Semiurban,Y
+APP10786,31,Male,Yes,3.0,Not Graduate,Self-Employed,56478.0,771.0,260392.0,8,29713.0,Rural,Y
+APP10787,30,Female,Yes,1.0,Not Graduate,Salaried,52796.0,763.0,251188.0,22,10926.0,Rural,N
+APP10788,31,Male,No,0.0,Graduate,Salaried,48348.0,561.0,243791.0,23,14170.0,Urban,N
+APP10789,36,Female,No,,Graduate,Salaried,32516.0,703.0,186563.0,2,13684.0,Semiurban,Y
+APP10790,21,Female,Yes,4.0,Graduate,Salaried,49281.0,756.0,200557.0,24,8446.0,Rural,Y
+APP10791,21,Male,Yes,0.0,Graduate,Salaried,38570.0,556.0,412755.0,2,12378.0,Urban,N
+APP10792,37,Female,Yes,3.0,Not Graduate,Salaried,29494.0,679.0,238061.0,19,11200.0,Semiurban,Y
+APP10793,21,Female,,2.0,Graduate,Unemployed,61202.0,701.0,163562.0,12,33013.0,Rural,Y
+APP10794,35,Male,No,0.0,Graduate,Salaried,59043.0,657.0,193207.0,9,24937.0,Urban,N
+APP10795,47,Female,Yes,4.0,Graduate,Salaried,19839.0,541.0,371041.0,14,2164.0,Urban,
+APP10796,22,,Yes,2.0,Graduate,Salaried,49792.0,,324317.0,9,14324.0,Semiurban,N
+APP10797,48,Female,Yes,3.0,Graduate,Self-Employed,69923.0,655.0,311636.0,24,24080.0,Rural,Y
+APP10798,48,Female,Yes,0.0,Graduate,Salaried,71066.0,669.0,221673.0,29,8763.0,Urban,Y
+APP10799,46,Female,No,1.0,Graduate,Unemployed,70465.0,638.0,313070.0,25,18742.0,Rural,N
+APP10800,49,Female,Yes,3.0,Graduate,Salaried,52700.0,647.0,179208.0,13,10119.0,RURAL,N
+APP10801,57,Female,Yes,3.0,Not Graduate,Self-Employed,36789.0,677.0,221442.0,15,4025.0,Semiurban,Y
+APP10802,24,Male,Yes,0.0,Graduate,Self-Employed,32493.0,713.0,356678.0,13,9944.0,Semiurban,N
+APP10803,28,Female,Yes,3.0,Not Graduate,Salaried,58203.0,657.0,346171.0,24,7730.0,Urban,N
+APP10804,35,Male,Yes,4.0,Graduate,Salaried,58827.0,649.0,141990.0,17,20311.0,Rural,Y
+APP10805,51,Female,Yes,3.0,Graduate,Salaried,75172.0,687.0,155892.0,14,10137.0,Rural,Y
+APP10806,60,Female,No,1.0,Not Graduate,Self-Employed,71800.0,536.0,261957.0,12,29567.0,Rural,N
+APP10807,62,Male,No,4.0,Graduate,Self-Employed,,716.0,439875.0,11,7325.0,Urban,N
+APP10808,47,Female,No,3.0,Graduate,Salaried,29604.0,680.0,39288.0,17,14747.0,Semiurban,Y
+APP10809,39,Female,No,0.0,Graduate,Salaried,46256.0,683.0,280617.0,21,2919.0,Rural,Y
+APP10810,39,Male,Yes,0.0,Not Graduate,Salaried,55910.0,752.0,98635.0,13,17388.0,Urban,Y
+APP10811,23,Female,Yes,4.0,Not Graduate,Salaried,48363.0,534.0,180224.0,25,10159.0,Semiurban,Y
+APP10812,41,Female,Yes,1.0,Graduate,,41598.0,532.0,209913.0,25,6761.0,Semiurban,N
+APP10813,44,Female,No,0.0,Graduate,Salaried,56552.0,701.0,203744.0,13,,Semiurban,Y
+APP10814,30,Male,Yes,2.0,Graduate,Salaried,42929.0,679.0,191282.0,28,20220.0,Semiurban,Y
+APP10815,55,Female,Yes,2.0,Graduate,Self-Employed,40695.0,693.0,250793.0,5,20658.0,Rural,N
+APP10816,57,Female,Yes,2.0,Graduate,Self-Employed,57606.0,645.0,191122.0,28,11615.0,Urban,Y
+APP10817,34,Male,Yes,3.0,Graduate,Self-Employed,44764.0,730.0,89130.0,9,5690.0,Rural,Y
+APP10818,62,Female,No,4.0,Not Graduate,Salaried,56394.0,750.0,335786.0,17,23126.0,Rural,N
+APP10819,25,MALE,No,3.0,Graduate,,56918.0,716.0,332816.0,8,19409.0,Urban,Y
+APP10820,61,Female,Yes,0.0,Not Graduate,Salaried,31490.0,660.0,342749.0,13,4739.0,Rural,N
+APP10821,55,Male,No,0.0,Graduate,,43338.0,522.0,80519.0,10,18642.0,Urban,N
+APP10822,31,Female,Yes,0.0,Not Graduate,Salaried,77880.0,738.0,282881.0,21,24101.0,Urban,Y
+APP10823,50,Female,Yes,1.0,Graduate, self-employed ,31083.0,772.0,324358.0,2,11709.0,Semiurban,Y
+APP10824,34,Male,Yes,1.0,Graduate,Salaried,13900.0,728.0,136568.0,25,3192.0,Rural,Y
+APP10825,56,Male,No,4.0,Graduate,Self-Employed,18487.0,614.0,251009.0,28,4983.0,Rural,Y
+APP10826,28,Female,Yes,1.0,Graduate,Self-Employed,52524.0,731.0,237211.0,17,7362.0,Semiurban,Y
+APP10827,32,Female,Yes,0.0,Graduate,Self-Employed,52557.0,745.0,452637.0,16,22508.0,,Y
+APP10828,34,Male,No,4.0,Graduate,Self-Employed,49883.0,797.0,461695.0,21,6410.0,Urban,Y
+APP10829,29,Female,Yes,1.0,Graduate,Unemployed,73855.0,614.0,66921.0,6,,Rural,N
+APP10830,35,Female,Yes,4.0,Graduate,Salaried,,663.0,524332.0,23,5388.0,Semiurban,N
+APP10831,48,Male,No,3.0,Not Graduate,Salaried,59127.0,736.0,149325.0,6,25028.0,Urban,Y
+APP10832,49,Female,No,4.0,Not Graduate,Self-Employed,80106.0,684.0,357874.0,20,4783.0,Urban,Y
+APP10833,45,Female,No,4.0,Graduate,Salaried,31700.0,596.0,356755.0,9,5914.0,urban,N
+APP10834,29,Male,No,0.0,Not Graduate,Salaried,,711.0,140474.0,23,12834.0,Urban,Y
+APP10835,30,Male,Yes,3.0,Graduate,Self-Employed,38448.0,723.0,304259.0,24,,Urban,Y
+APP10836,62,Male,Yes,2.0,Graduate,Salaried,35902.0,687.0,238171.0,6,18296.0,Rural,N
+APP10837,32,Female,No,3.0,Not Graduate,Self-Employed,46127.0,696.0,310976.0,19,10969.0,Urban,Y
+APP10838,25,Male,Yes,3.0,Graduate,Salaried,77695.0,661.0,,15,37877.0,Semiurban,N
+APP10839,41,Female,Yes,2.0,Graduate,Self-Employed,85073.0,791.0,381597.0,9,11205.0,Rural,Y
+APP10840,21,Male,No,1.0,Graduate,Self employed,45953.0,612.0,258294.0,18,10828.0,urban,N
+APP10841,36,Male,Yes,,Graduate,Self-Employed,86291.0,636.0,231534.0,30,6570.0,Rural,Y
+APP10842,59,Male,Yes,,Graduate,Self-Employed,52640.0,681.0,370567.0,0,22174.0,Semiurban,N
+APP10843,33,Female,No,4.0,Graduate,Salaried,83566.0,746.0,313844.0,29,10473.0,Urban,N
+APP10844,52,Female,No,1.0,Graduate,Salaried,50321.0,568.0,330499.0,26,8983.0,Rural,N
+APP10845,43,Male,No,4.0,Graduate,Salaried,54359.0,582.0,176895.0,16,23788.0,Semiurban,
+APP10846,36,Female,No,1.0,Graduate,Salaried,58579.0,527.0,135021.0,18,18591.0,Semiurban,N
+APP10847,50,Female,Yes,2.0,Graduate,,109219.0,682.0,187551.0,11,6224.0,Rural,Y
+APP10848,47,Female,No,4.0,Not Graduate,Salaried,67323.0,596.0,181710.0,4,3441.0,Rural,N
+APP10849,35,Male,Yes,1.0,Not Graduate,Self-Employed,39269.0,,336482.0,17,11990.0,Rural,Y
+APP10850,31,FEMALE,No,1.0,Graduate,Salaried,69442.0,730.0,357358.0,25,14060.0,Rural,Y
+APP10851,62,Female,Yes,4.0,Not Graduate,Salaried,45487.0,632.0,232936.0,7,6375.0,Urban,Y
+APP10852,28,Female,No,4.0,Graduate,Salaried,43184.0,697.0,407401.0,60,15408.0,Semiurban,N
+APP10853,64,Female,Yes,1.0,Graduate,,68355.0,658.0,400532.0,23,11225.0,Urban,N
+APP10854,42,Male,No,1.0,Graduate,Salaried,52560.0,730.0,276774.0,23,18191.0,Rural,Y
+APP10855,65,Female,Yes,1.0,Graduate,Unemployed,57014.0,716.0,159592.0,10,13662.0,,Y
+APP10856,36,Female,Yes,0.0,Not Graduate,Self-Employed,52252.0,,423291.0,12,7492.0,Semiurban,N
+APP10857,46,Female,Yes,2.0,Not Graduate,Salaried,58058.0,667.0,243288.0,12,6912.0,Semiurban,Y
+APP10858,48,Female,,1.0,Graduate,Self-Employed,59649.0,758.0,263878.0,26,10047.0,Rural,Y
+APP10859,36,Male,No,4.0,Graduate,Salaried,17135.0,710.0,212643.0,27,1112.0,Urban,Y
+APP10860,30,Female,Yes,0.0,Graduate,Salaried,63998.0,575.0,152123.0,12,13060.0,Semiurban,Y
+APP10861,44,,Yes,3.0,Graduate,Self-Employed,34324.0,729.0,88450.0,30,17196.0,Rural,Y
+APP10862,50,Female,Yes,2.0,Graduate,Salaried,26039.0,599.0,319616.0,17,12126.0,Urban,N
+APP10863,32,Female,Yes,,Not Graduate,Salaried,50949.0,786.0,163826.0,11,12024.0,Rural,N
+APP10864,55,Female,No,0.0,Not Graduate,Self-Employed,53512.0,757.0,586548.0,0,18083.0,Urban,Y
+APP10865,49,Male,yes,2.0,Not Graduate,Salaried,39517.0,702.0,130532.0,18,13186.0,Rural,Y
+APP10866,28,Female,Yes,3.0,Graduate,Salaried,66959.0,692.0,111688.0,19,31094.0,Semiurban,Y
+APP10867,63,Male,Yes,1.0,Graduate,Salaried,27841.0,664.0,306115.0,30,4681.0,Rural,Y
+APP10868,22,Female,Yes,4.0,Graduate,Self-Employed,44675.0,731.0,418224.0,22,8854.0,Rural,N
+APP10869,50,Female,No,2.0,Not Graduate,Self-Employed,41472.0,652.0,257105.0,0,8331.0,Semiurban,Y
+APP10870,40,Male,Yes,1.0,Graduate,Unemployed,51161.0,698.0,312947.0,17,3604.0,Rural,Y
+APP10871,50,Female,Yes,0.0,Graduate,UNEMPLOYED,57020.0,745.0,47210.0,23,11823.0,Semiurban,Y
+APP10872,55,Female,No,0.0,Graduate,Self-Employed,33858.0,638.0,175474.0,15,16555.0,Semiurban,N
+APP10873,51,Male,Yes,2.0,Not Graduate,Salaried,65037.0,634.0,131902.0,13,32908.0,Rural,N
+APP10874,50,Male,yes,2.0,Not Graduate,Salaried,53134.0,590.0,41545.0,25,5569.0,Urban,Y
+APP10875,58,Male,Yes,4.0,Graduate,Salaried,17945.0,600.0,262868.0,18,5007.0,Semiurban,N
+APP10876,52,MALE,No,3.0,Graduate,Self-Employed,16745.0,543.0,30000.0,21,,Urban,Y
+APP10877,57,Female,Yes,0.0,Not Graduate,Salaried,51778.0,735.0,104558.0,14,15258.0,Semiurban,Y
+APP10878,39,Female,Yes,,Graduate,Self-Employed,48023.0,816.0,190909.0,8,15721.0,Rural,Y
+APP10879,30,Female,No,2.0,Graduate,Salaried,50138.0,,158559.0,16,3015.0,Urban,Y
+APP10880,31,Male,No,0.0,Graduate,salaried,51496.0,558.0,293605.0,29,24261.0,Semiurban,N
+APP10881,48,Female,Yes,3.0,Graduate,Unemployed,56060.0,734.0,283614.0,18,30095.0,Semiurban,Y
+APP10882,44,Female,No,2.0,Graduate,Self-Employed,69058.0,787.0,348318.0,21,26014.0,Rural,Y
+APP10883,24,Female,Yes,0.0,Not Graduate,Salaried,32000.0,646.0,332762.0,3,, semiurban ,N
+APP10884,30,Male,No,2.0,Graduate,Self-Employed,30905.0,688.0,375489.0,30,9704.0,Urban,N
+APP10885,64,Male,No,3.0,Graduate,Salaried,32320.0,529.0,249789.0,7,7018.0,Urban,N
+APP10886,53,Female,Yes,1.0,Graduate,Self-Employed,57201.0,700.0,283381.0,30,7121.0,Semiurban,Y
+APP10887,54,Female,Yes,1.0,Graduate,Salaried,74409.0,600.0,306267.0,13,25450.0,Semiurban,Y
+APP10888,29,Male,Yes,0.0,Graduate,Salaried,44236.0,695.0,265582.0,28,3206.0, semiurban ,Y
+APP10889,23,Female,No,1.0,Graduate,Salaried,12000.0,563.0,206309.0,27,5547.0,Semiurban,Y
+APP10890,34,Female,Yes,4.0,Graduate,Salaried,21328.0,721.0,213431.0,23,5555.0,Urban,Y
+APP10891,59,Female,Yes,3.0,Graduate,Salaried,37005.0,757.0,160069.0,28,9524.0,Rural,Y
+APP10892,43,Male,No,0.0,Graduate,Salaried,41961.0,621.0,296378.0,18,8962.0,Urban,Y
+APP10893,56,Female,No,2.0,Graduate,Unemployed,44649.0,595.0,239658.0,26,23873.0,Semiurban,N
+APP10894,42,Male,Yes,0.0,Graduate,Salaried,52694.0,518.0,177051.0,5,7243.0,Semiurban,N
+APP10895,43,Female,No,2.0,Graduate,Salaried,46389.0,660.0,177153.0,2,5829.0,Urban,N
+APP10896,48,Male,Yes,0.0,Graduate,Salaried,70888.0,636.0,116856.0,16,9411.0,Semiurban,Y
+APP10897,64,Male,No,3.0,Graduate,Self-Employed,39832.0,564.0,357673.0,25,15107.0,Semiurban,N
+APP10898,40,Female,Yes,2.0,Not Graduate,Salaried,36478.0,714.0,258648.0,23,19915.0,Rural,N
+APP10899,47,Female,Yes,3.0,Graduate,Salaried,60620.0,646.0,155092.0,16,10168.0,Urban,N
+APP10900,62,Female,No,2.0,Not Graduate,Self-Employed,24358.0,599.0,338940.0,16,12247.0,Rural,N
+APP10901,37,Female,,1.0,Graduate,Salaried,-5000.0,638.0,188351.0,18,11172.0,Semiurban,Y
+APP10902,58,Female,,1.0,Not Graduate,Unemployed,53846.0,760.0,95285.0,26,,Rural,N
+APP10903,45,Female,Yes,1.0,Graduate,Salaried,49346.0,725.0,362334.0,26,3467.0,RURAL,Y
+APP10904,60,female,,2.0,Graduate,Self-Employed,80589.0,670.0,190919.0,3,24002.0,Urban,Y
+APP10905,42,Female,No,2.0,Graduate,Salaried,40800.0,726.0,,18,15393.0,Rural,Y
+APP10906,49,Male,No,3.0,Graduate,Self-Employed,,593.0,254530.0,11,28343.0,Semiurban,N
+APP10907,35,Female,No,0.0,Not Graduate,Self-Employed,47942.0,682.0,375685.0,24,8098.0,Urban,Y
+APP10908,49,Male,No,1.0,Graduate,Salaried,29014.0,691.0,252204.0,15,13470.0,Rural,Y
+APP10909,35,Male,Yes,4.0,Graduate,Salaried,53259.0,645.0,118097.0,30,28497.0,Urban,Y
+APP10910,48,Female,Yes,4.0,Graduate,Salaried,32628.0,713.0,309826.0,13,9123.0,Semiurban,N
+APP10911,56,Male,No,4.0,Graduate,Salaried,38468.0,621.0,196651.0,21,14155.0,Rural,Y
+APP10912,40,Female,No,1.0,Graduate,Unemployed,59147.0,718.0,457672.0,3,26333.0,Rural,N
+APP10913,40,Male,No,0.0,Not Graduate,Salaried,62000.0,721.0,249877.0,28,10586.0,Rural,Y
+APP10914,35,Male,No,0.0,Graduate,Salaried,40801.0,461.0,30000.0,4,19675.0,Semiurban,Y
+APP10915,53,Female,Yes,0.0,Not Graduate,Unemployed,69773.0,769.0,289310.0,11,13264.0,Urban,N
+APP10916,47,Female,No,4.0,Graduate,Self-Employed,72835.0,451.0,463906.0,25,31896.0,Urban,N
+APP10917,44,Female,No,4.0,Not Graduate,Self-Employed,77853.0,634.0,423351.0,29,8256.0,Rural,N
+APP10918,22,FEMALE,,4.0,Graduate,Salaried,61529.0,757.0,451405.0,15,11949.0,Semiurban,Y
+APP10919,25,Female,No,3.0,Graduate,Salaried,76542.0,656.0,137826.0,15,24249.0,Urban,N
+APP10920,21,Male,Yes,1.0,Not Graduate,Salaried,18146.0,570.0,350337.0,1,5670.0,Rural,N
+APP10921,59,Female,,2.0,Graduate,Salaried,46278.0,598.0,,30,21992.0,Rural,N
+APP10922,59,Male,Yes,4.0,Graduate,Salaried,,757.0,274672.0,0,19946.0,Urban,N
+APP10923,24,Male,No,4.0,Graduate,Salaried,54146.0,536.0,109975.0,0,5610.0,Rural,N
+APP10924,23,Male,Yes,2.0,Graduate,Salaried,41714.0,765.0,179110.0,14,7746.0,Semiurban,Y
+APP10925,56,Male,Yes,4.0,Not Graduate,Salaried,49009.0,676.0,175613.0,0,11213.0,Semiurban,Y
+APP10926,44,Male,Yes,1.0,Not Graduate,Salaried,85879.0,591.0,348841.0,5,24858.0,,N
+APP10927,34,Female,Yes,2.0,Graduate,Salaried,48945.0,636.0,338079.0,19,14534.0,Urban,N
+APP10928,48,Male,Yes,4.0,Not Graduate,Salaried,59448.0,604.0,280450.0,21,28422.0,Urban,N
+APP10929,31,Female,No,1.0,Graduate,Salaried,47819.0,745.0,101454.0,9,20815.0,Rural,Y
+APP10930,29,Female,Yes,3.0,Not Graduate,Self-Employed,53363.0,735.0,215720.0,24,3171.0,Semiurban,N
+APP10931,37,MALE,No,2.0,Graduate,Self-Employed,52108.0,551.0,167927.0,18,14461.0,Urban,N
+APP10932,61,Male,Yes,1.0,Graduate,Salaried,60070.0,650.0,345664.0,7,21567.0,Rural,Y
+APP10933,55,Female,Yes,1.0,Graduate,Salaried,72976.0,615.0,379600.0,22,20448.0,Urban,Y
+APP10934,29,Female,No,3.0,Graduate,Salaried,81653.0,777.0,366202.0,18,9416.0,Rural,Y
+APP10935,46,Male,No,2.0,Graduate,Salaried,57573.0,579.0,166926.0,25,14321.0,Urban,Y
+APP10936,60,Female,Yes,1.0,Graduate,Salaried,62612.0,800.0,30000.0,4,16018.0,Semiurban,Y
+APP10937,63,Male,No,3.0,Graduate,Unemployed,31284.0,678.0,55634.0,7,4500.0,Semiurban,Y
+APP10938,55,Female,No,0.0,Graduate,Salaried,50418.0,593.0,406379.0,9,21587.0,Rural,N
+APP10939,26,Male,Yes,0.0,Graduate,Salaried,68925.0,629.0,205862.0,10,14523.0,Semiurban,Y
+APP10940,31,Female,No,4.0,Graduate,Self-Employed,67587.0,620.0,167420.0,27,23283.0,Rural,N
+APP10941,30,Male,No,3.0,Graduate,Salaried,55809.0,584.0,430693.0,22,17182.0,Urban,N
+APP10942,27,Male,No,2.0,Not Graduate,Salaried,67955.0,687.0,389168.0,16,33211.0,Semiurban,Y
+APP10943,28,Male,Yes,,Graduate,Salaried,60834.0,588.0,252689.0,16,6753.0,,Y
+APP10944,35,Male,Yes,2.0,Not Graduate,Unemployed,73606.0,516.0,217726.0,27,7886.0,Urban,N
+APP10945,45,Male,,2.0,Not Graduate,Salaried,57208.0,652.0,235469.0,13,11451.0,Rural,Y
+APP10946,38,Male,No,2.0,Graduate,Self-Employed,45597.0,545.0,274988.0,6,12111.0,Rural,N
+APP10947,39,Male,No,0.0,Graduate,Self-Employed,58045.0,624.0,426005.0,4,11567.0,Rural,N
+APP10948,32,Female,,2.0,Graduate,Salaried,12000.0,612.0,296471.0,10,5179.0,Urban,N
+APP10949,27,Female,No,2.0,Not Graduate,Self-Employed,58892.0,615.0,329863.0,20,10167.0,Rural,N
+APP10950,65,Female,Yes,1.0,Graduate,Salaried,12000.0,830.0,378620.0,14,1109.0,urban,N
+APP10951,47,Male,Yes,0.0,Not Graduate,Salaried,20978.0,684.0,121336.0,13,5389.0,,Y
+APP10952,31,Male,No,4.0,Not Graduate,Salaried,60132.0,698.0,333035.0,14,26259.0,Semiurban,Y
+APP10953,57,Male,Yes,3.0,Graduate,Unemployed,60596.0,547.0,217597.0,30,28800.0,Urban,N
+APP10954,58,Male,Yes,12.0,Not Graduate,Salaried,31076.0,631.0,30000.0,30,12949.0,Semiurban,Y
+APP10955,64,female,Yes,3.0,Graduate,Salaried,39182.0,696.0,30000.0,5,12889.0,Urban,N
+APP10956,28,female,Yes,3.0,Not Graduate,Unemployed,76670.0,603.0,138007.0,3,31595.0,Semiurban,Y
+APP10957,49,Male,No,0.0,Not Graduate,Salaried,43287.0,748.0,308435.0,7,16912.0,Semiurban,Y
+APP10958,65,FEMALE,No,2.0,Graduate,Self-Employed,92373.0,590.0,262518.0,26,15443.0,Semiurban,Y
+APP10959,57,Female,Yes,4.0,Graduate,Self-Employed,51965.0,659.0,270280.0,14,16908.0,Rural,Y
+APP10960,31,Female,Yes,1.0,Graduate,Salaried,59345.0,636.0,464604.0,26,25833.0,Rural,N
+APP10961,61,Male,Yes,4.0,Not Graduate,Self-Employed,81104.0,692.0,110400.0,20,16915.0,Urban,N
+APP10962,39,FEMALE,Yes,0.0,Graduate,,54358.0,632.0,246982.0,17,20492.0,Urban,N
+APP10963,43,Female,Yes,1.0,Not Graduate,Salaried,33958.0,660.0,283488.0,8,9873.0,Urban,N
+APP10964,46,Male,Yes,1.0,Graduate,Unemployed,50025.0,662.0,169010.0,10,15087.0,Rural,Y
+APP10965,55,Female,No,3.0,Graduate,Unemployed,51359.0,625.0,253116.0,4,4881.0,Urban,N
+APP10966,26,Male,Yes,0.0,Not Graduate,Self-Employed,27435.0,716.0,74006.0,16,10511.0,Urban,Y
+APP10967,45,Male,Yes,1.0,Graduate,Self-Employed,47395.0,698.0,405090.0,8,22884.0,Urban,Y
+APP10968,57,Male,Yes,3.0,Graduate,Salaried,38641.0,673.0,175022.0,9,4665.0,Rural,Y
+APP10969,45,Male,No,1.0,Graduate,Salaried,68638.0,648.0,473454.0,1,15996.0,Semiurban,Y
+APP10970,33,Male,Yes,4.0,Graduate,Salaried,52623.0,740.0,246428.0,24,3912.0,Rural,N
+APP10971,23,Male,Yes,4.0,Graduate,Salaried,46910.0,662.0,363086.0,29,3041.0,Urban,Y
+APP10972,45,, Yes ,1.0,Graduate,Self-Employed,50089.0,657.0,244137.0,15,,Semiurban,N
+APP10973,52,Female,Yes,2.0,Graduate,Self-Employed,56016.0,688.0,246618.0,16,16622.0,Semiurban,Y
+APP10974,45,Male,No,1.0,Graduate,Salaried,63103.0,807.0,185757.0,28,14372.0,Urban,Y
+APP10975,65,Female,Yes,1.0,Graduate,Salaried,,579.0,263104.0,15,6374.0,Rural,Y
+APP10976,48,Female,No,3.0,Graduate, self-employed ,33251.0,738.0,284980.0,19,17956.0,Rural,Y
+APP10977,43,Male,No,1.0,Graduate,Salaried,71884.0,538.0,163732.0,13,12661.0,Urban,N
+APP10978,23,Male,Yes,0.0,Not Graduate,Unemployed,44578.0,696.0,236245.0,15,18404.0,Rural,N
+APP10979,46,Male,No,,Graduate,Self-Employed,26497.0,798.0,182889.0,16,5084.0,Semiurban,Y
+APP10980,28,Male,Yes,4.0,Graduate,Salaried,59989.0,717.0,502963.0,22,5114.0,Semiurban,N
+APP10981,53,Female,No,1.0,Graduate,Salaried,60341.0,693.0,240130.0,18,23632.0,Rural,Y
+APP10982,28,Male,No,1.0,Not Graduate,Self-Employed,24447.0,638.0,419976.0,15,1242.0,Semiurban,Y
+APP10983,61,Male,No,3.0,Not Graduate,,56131.0,682.0,228482.0,2,21772.0,Urban,Y
+APP10984,34,Male,No,0.0,Not Graduate,Self-Employed,65240.0,661.0,278522.0,28,11429.0,Rural,Y
+APP10985,40,Male,,1.0,Not Graduate,Salaried,58739.0,621.0,104650.0,27,24850.0,Rural,Y
+APP10986,27,Male,Yes,0.0,Graduate,Salaried,63376.0,658.0,200822.0,5,27561.0,Urban,N
+APP10987,30,FEMALE,Yes,,Not Graduate,Salaried,26723.0,695.0,273159.0,9,11011.0,Rural,Y
+APP10988,62,Male,No,4.0,Graduate,Self-Employed,57959.0,622.0,424460.0,30,,Semiurban,Y
+APP10989,33,Male,No,3.0,Not Graduate,Unemployed,46553.0,620.0,274418.0,9,18708.0,Urban,N
+APP10990,44,Female,NO,1.0,Not Graduate,Self-Employed,43310.0,578.0,402209.0,25,23607.0,Semiurban,N
+APP10991,65,Female,Yes,3.0,Not Graduate,Salaried,67670.0,709.0,320480.0,24,11593.0,Rural,Y
+APP10992,49,Female,Yes,3.0,Graduate,Self-Employed,78627.0,721.0,429014.0,26,14713.0,Urban,Y
+APP10993,22,Female,No,4.0,Not Graduate,Salaried,84299.0,697.0,243505.0,0,38505.0,Rural,N
+APP10994,37,Female,No,0.0,Graduate,Salaried,75667.0,752.0,512924.0,14,9852.0,Rural,Y
+APP10995,38,Male,Yes,3.0,Graduate,Unemployed,50025.0,687.0,196606.0,17,19024.0,Rural,Y
+APP10996,33,Male,Yes,0.0,Graduate,Salaried,58349.0,709.0,165689.0,25,24945.0,Urban,Y
+APP10997,31,Male,,2.0,Graduate,Unemployed,65803.0,703.0,116894.0,6,4513.0,Urban,Y
+APP10998,43,Female,Yes,,Graduate,Salaried,54181.0,673.0,506413.0,9,17711.0,Rural,N
+APP10999,37,Male,No,0.0,Graduate,Salaried,54354.0,640.0,340139.0,5,18368.0,Semiurban,Y
+APP11000,34,Female,Yes,0.0,Graduate,Salaried,66828.0,846.0,213247.0,23,13481.0,Semiurban,Y
+APP10779,31,Male,No,3.0,Not Graduate,Salaried,53087.0,,301205.0,7,24747.0,Rural,Y
+APP10335,36,Male,Yes,3.0,Not Graduate,Salaried,52590.0,711.0,195931.0,7,20208.0,Semiurban,N
+APP10272,24,Male,No,0.0,Graduate,Self-Employed,57697.0,789.0,130051.0,0,21712.0,Semiurban,Y
+APP10803,28,Female,Yes,3.0,Not Graduate,Salaried,58203.0,657.0,346171.0,24,7730.0,Urban,N
+APP10217,56,Male,Yes,4.0,Not Graduate,Salaried,61686.0,544.0,251241.0,1,7029.0,Semiurban,Y
+APP10409,56,Female,No,4.0,Not Graduate,Self-Employed,16125.0,679.0,30000.0,17,6062.0,Urban,Y
+APP10813,44,Female,No,0.0,Graduate,Salaried,56552.0,701.0,203744.0,13,,Semiurban,Y
+APP10095,46,Female,Yes,4.0,Graduate,Salaried,21628.0,631.0,260405.0,25,5621.0,Urban,Y
+APP10488,40,Female,No,1.0,Graduate,Salaried,59745.0,577.0,343275.0,9,14790.0,Rural,Y
+APP10171,39,Male,Yes,2.0,Not Graduate,Salaried,40214.0,594.0,156410.0,1,5810.0,Urban,Y
+APP10025,54,Male,Yes,1.0,Not Graduate,Salaried,44290.0,522.0,103318.0,9,24308.0,Urban,N
+APP10243,40,Male,Yes,3.0,Graduate,Salaried,20361.0,,96696.0,7,1645.0,Semiurban,Y
