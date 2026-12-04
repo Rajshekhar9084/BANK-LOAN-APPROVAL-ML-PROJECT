@@ -1,4 +1,5 @@
 import pandas as pd
+import joblib
 
 df=pd.read_excel("cleanned_data.xlsx")
 
@@ -53,5 +54,10 @@ X_train[num_cols]=sc.fit_transform(X_train[num_cols])
 
 X_test[num_cols]=sc.transform(X_test[num_cols])
 
+joblib.dump(X_train,'X_train.pkl')
+joblib.dump(X_test,'X_test.pkl')
+joblib.dump(Y_train,'Y_train.pkl')
+joblib.dump(Y_test,'Y_test.pkl')
+joblib.dump(sc,'scaler.pkl')
 
 print(X_train)
